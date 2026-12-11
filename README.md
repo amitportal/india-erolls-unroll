@@ -210,12 +210,12 @@ unroll download-sources --group datasets --out ./training_sources
 ---
 
 
-## 5. Solve Captchas Automatically with
+## 5. Solve Captchas in runtime with
 
 git clone https://github.com/amitportal/eci_captcha_solver
 
 
-## 5. Citation & License
+## 6. Citation & License
 
 - **Code, Profiles, Schemas, Models, Evaluation Tables & Parsed Gujarat 2024 Metadata:** GNU Affero General Public License v3.0 (`AGPL-3.0-or-later`), Copyright (C) 2026 Amit Kumar. See [`LICENSE`](LICENSE).
 - **Third-Party Notices (Public Records & External Training Corpora):** See [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
