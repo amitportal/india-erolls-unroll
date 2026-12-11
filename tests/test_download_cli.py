@@ -1,4 +1,4 @@
-"""Unit tests for the policy-compliant ECI roll downloader CLI & API helpers."""
+"""Unit tests for the ECI roll downloader CLI & API helpers."""
 
 import base64
 import json
