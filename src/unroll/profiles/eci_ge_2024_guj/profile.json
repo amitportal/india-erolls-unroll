@@ -1,0 +1,247 @@
+{
+  "id": "eci_ge_2024_guj",
+  "version": 1,
+  "language": "gu",
+  "script": "Gujr",
+  "reference": {
+    "file": "2024-FC-EROLLGEN-S06-11-FinalRoll-Revision2-GUJ-3-WI.pdf",
+    "sha256": "2d0539fa595d507c73bf519173eab077efb362b09720651646a0317571b64854",
+    "raster_width": 960
+  },
+  "page_literals": {
+    "assembly": {
+      "text": "વિધાનસભા મત વિભાગનો નંબર અને નામ :",
+      "source_page": 3,
+      "source_bbox": [
+        26,
+        7,
+        225,
+        22
+      ],
+      "window": [
+        0,
+        0,
+        0.54,
+        0.035
+      ]
+    },
+    "part": {
+      "text": "ભાગ નંબર :",
+      "source_page": 3,
+      "source_bbox": [
+        860,
+        8,
+        918,
+        22
+      ],
+      "window": [
+        0.77,
+        0,
+        1.0,
+        0.035
+      ]
+    },
+    "cover": {
+      "text": "મતદારયાદી",
+      "source_page": 1,
+      "source_bbox": [
+        350,
+        61,
+        442,
+        84
+      ],
+      "window": [
+        0.08,
+        0.015,
+        0.9,
+        0.13
+      ]
+    },
+    "map": {
+      "text": "Google Map View",
+      "source_page": 2,
+      "source_bbox": [
+        641,
+        55,
+        781,
+        75
+      ],
+      "window": [
+        0.4,
+        0.025,
+        1.0,
+        0.12
+      ]
+    },
+    "summary": {
+      "text": "મતદારનું સંક્ષિપ્ત વિવરણ",
+      "source_page": 33,
+      "source_bbox": [
+        18,
+        53,
+        168,
+        79
+      ],
+      "window": [
+        0,
+        0.025,
+        0.55,
+        0.13
+      ]
+    }
+  },
+  "heading_literals": {
+    "section": {
+      "text": "વિભાગનો નંબર અને નામ",
+      "source_page": 3,
+      "source_bbox": [
+        26,
+        24,
+        143,
+        38
+      ]
+    },
+    "additions": {
+      "text": "ઘટક - 1 : વધારા યાદી",
+      "source_page": 32,
+      "source_bbox": [
+        25,
+        24,
+        140,
+        38
+      ]
+    }
+  },
+  "cover_literals": {
+    "station_name_label": {
+      "text": "મતદાન મથકનો નંબર અને નામ :",
+      "source_page": 1,
+      "source_bbox": [
+        24,
+        728,
+        191,
+        744
+      ],
+      "window": [
+        0,
+        0.46,
+        0.34,
+        0.98
+      ]
+    },
+    "station_address_label": {
+      "text": "મતદાન મથકનું સ્થળ તથા સરનામું :",
+      "source_page": 1,
+      "source_bbox": [
+        24,
+        802,
+        205,
+        822
+      ],
+      "window": [
+        0,
+        0.46,
+        0.34,
+        0.98
+      ]
+    }
+  },
+  "box_literals": {
+    "name": {
+      "text": "મતદારનું નામ :",
+      "source_page": 3,
+      "source_bbox": [
+        29,
+        70,
+        121,
+        87
+      ],
+      "window": [
+        0,
+        0.095,
+        0.42,
+        0.45
+      ]
+    },
+    "father": {
+      "text": "પિતાનું નામ :",
+      "source_page": 3,
+      "source_bbox": [
+        30,
+        86,
+        108,
+        103
+      ],
+      "window": [
+        0,
+        0.17,
+        0.38,
+        0.68
+      ]
+    },
+    "husband": {
+      "text": "પતિનું નામ :",
+      "source_page": 3,
+      "source_bbox": [
+        643,
+        86,
+        717,
+        103
+      ],
+      "window": [
+        0,
+        0.17,
+        0.38,
+        0.68
+      ]
+    },
+    "house": {
+      "text": "ઘર નંબર :",
+      "source_page": 3,
+      "source_bbox": [
+        30,
+        102,
+        93,
+        118
+      ],
+      "window": [
+        0,
+        0.23,
+        0.36,
+        0.78
+      ]
+    },
+    "age": {
+      "text": "ઉંમર :",
+      "source_page": 3,
+      "source_bbox": [
+        30,
+        117,
+        68,
+        129
+      ],
+      "window": [
+        0,
+        0.33,
+        0.25,
+        0.88
+      ]
+    },
+    "gender": {
+      "text": "જાતિ :",
+      "source_page": 3,
+      "source_bbox": [
+        92,
+        117,
+        131,
+        129
+      ],
+      "window": [
+        0.15,
+        0.33,
+        0.52,
+        0.88
+      ]
+    }
+  }
+}

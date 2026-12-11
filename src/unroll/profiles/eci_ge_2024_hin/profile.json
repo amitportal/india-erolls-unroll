@@ -1,0 +1,273 @@
+{
+  "id": "eci_ge_2024_hin",
+  "version": 2,
+  "language": "hi",
+  "script": "Deva",
+  "reference": {
+    "file": "2024-FC-EROLLGEN-S04-49-FinalRoll-Revision2-HIN-1-WI-1.pdf",
+    "sha256": "771d529d6ef9f26ed8bbf9f5fb6cbb3f5eb8ec66f17ef221bbac278b673f2960",
+    "raster_width": 960
+  },
+  "page_literals": {
+    "assembly": {
+      "text": "विधानसभा निर्वाचन क्षेत्र की संख्या एवं नाम :",
+      "source_file": "2024-FC-EROLLGEN-S04-49-FinalRoll-Revision2-HIN-1-WI-3.pdf",
+      "source_sha256": "39efadab8bc0909c405cb33f1dcbd9f947b741516e0c1b4f0124778351573a21",
+      "source_page": 3,
+      "source_bbox": [
+        25,
+        8,
+        240,
+        24
+      ],
+      "window": [
+        0,
+        0,
+        0.54,
+        0.035
+      ]
+    },
+    "part": {
+      "text": "भाग संख्या :",
+      "source_file": "2024-FC-EROLLGEN-S04-49-FinalRoll-Revision2-HIN-1-WI-3.pdf",
+      "source_sha256": "39efadab8bc0909c405cb33f1dcbd9f947b741516e0c1b4f0124778351573a21",
+      "source_page": 3,
+      "source_bbox": [
+        850,
+        8,
+        918,
+        22
+      ],
+      "window": [
+        0.77,
+        0,
+        1.0,
+        0.035
+      ]
+    },
+    "cover": {
+      "text": "निर्वाचक नामावली",
+      "source_file": "2024-FC-EROLLGEN-S04-49-FinalRoll-Revision2-HIN-1-WI-1.pdf",
+      "source_sha256": "771d529d6ef9f26ed8bbf9f5fb6cbb3f5eb8ec66f17ef221bbac278b673f2960",
+      "source_page": 1,
+      "source_bbox": [
+        325,
+        63,
+        482,
+        85
+      ],
+      "window": [
+        0.08,
+        0.015,
+        0.9,
+        0.13
+      ]
+    },
+    "map": {
+      "text": "Google Map View",
+      "source_file": "2024-FC-EROLLGEN-S04-49-FinalRoll-Revision2-HIN-1-WI-2.pdf",
+      "source_sha256": "01b3e30191b747f566132b91eb8f04675e15016cc8e9cc655b721ab42e95f8a8",
+      "source_page": 2,
+      "source_bbox": [
+        642,
+        56,
+        780,
+        75
+      ],
+      "window": [
+        0.4,
+        0.025,
+        1.0,
+        0.12
+      ]
+    },
+    "summary": {
+      "text": "मतदाताओं की संक्षिप्त विवरणी :",
+      "source_file": "2024-FC-EROLLGEN-S04-49-FinalRoll-Revision2-HIN-1-WI-34.pdf",
+      "source_sha256": "0e5ab3a9b790db84a9b63f44538149572c9c5525e06232badcf22cb95315ae14",
+      "source_page": 34,
+      "source_bbox": [
+        18,
+        53,
+        219,
+        77
+      ],
+      "window": [
+        0,
+        0.025,
+        0.55,
+        0.13
+      ]
+    }
+  },
+  "heading_literals": {
+    "section": {
+      "text": "अनुभाग संख्या एवं नाम :",
+      "source_file": "2024-FC-EROLLGEN-S04-49-FinalRoll-Revision2-HIN-1-WI-3.pdf",
+      "source_sha256": "39efadab8bc0909c405cb33f1dcbd9f947b741516e0c1b4f0124778351573a21",
+      "source_page": 3,
+      "source_bbox": [
+        25,
+        25,
+        146,
+        41
+      ]
+    },
+    "additions": {
+      "text": "घटक : - परिवर्धन सूची",
+      "source_file": "2024-FC-EROLLGEN-S04-49-FinalRoll-Revision2-HIN-1-WI-32.pdf",
+      "source_sha256": "0a347cc1c238dcec0f99b81e14e736538e9068ad062cd7897c010bc578bdd329",
+      "source_page": 32,
+      "source_bbox": [
+        25,
+        24,
+        143,
+        41
+      ]
+    }
+  },
+  "cover_literals": {
+    "station_name_label": {
+      "text": "मतदान केंद्र की संख्या व नाम :",
+      "source_page": 1,
+      "source_bbox": [
+        23,
+        750,
+        187,
+        767
+      ],
+      "window": [
+        0,
+        0.46,
+        0.34,
+        0.98
+      ]
+    },
+    "station_address_label": {
+      "text": "मतदान केंद्र का पता :",
+      "source_page": 1,
+      "source_bbox": [
+        23,
+        823,
+        139,
+        839
+      ],
+      "window": [
+        0,
+        0.46,
+        0.34,
+        0.98
+      ]
+    }
+  },
+  "box_literals": {
+    "name": {
+      "text": "निर्वाचक का नाम :",
+      "source_file": "2024-FC-EROLLGEN-S04-49-FinalRoll-Revision2-HIN-1-WI-3.pdf",
+      "source_sha256": "39efadab8bc0909c405cb33f1dcbd9f947b741516e0c1b4f0124778351573a21",
+      "source_page": 3,
+      "source_bbox": [
+        336,
+        72,
+        411,
+        84
+      ],
+      "window": [
+        0,
+        0.095,
+        0.35,
+        0.45
+      ]
+    },
+    "father": {
+      "text": "पिता का नाम :",
+      "source_file": "2024-FC-EROLLGEN-S04-49-FinalRoll-Revision2-HIN-1-WI-3.pdf",
+      "source_sha256": "39efadab8bc0909c405cb33f1dcbd9f947b741516e0c1b4f0124778351573a21",
+      "source_page": 3,
+      "source_bbox": [
+        336,
+        86,
+        396,
+        98
+      ],
+      "window": [
+        0,
+        0.17,
+        0.35,
+        0.68
+      ]
+    },
+    "husband": {
+      "text": "पति का नाम :",
+      "source_file": "2024-FC-EROLLGEN-S04-49-FinalRoll-Revision2-HIN-1-WI-3.pdf",
+      "source_sha256": "39efadab8bc0909c405cb33f1dcbd9f947b741516e0c1b4f0124778351573a21",
+      "source_page": 3,
+      "source_bbox": [
+        643,
+        86,
+        696,
+        99
+      ],
+      "window": [
+        0,
+        0.17,
+        0.35,
+        0.68
+      ]
+    },
+    "house": {
+      "text": "मकान संख्या :",
+      "source_file": "2024-FC-EROLLGEN-S04-49-FinalRoll-Revision2-HIN-1-WI-3.pdf",
+      "source_sha256": "39efadab8bc0909c405cb33f1dcbd9f947b741516e0c1b4f0124778351573a21",
+      "source_page": 3,
+      "source_bbox": [
+        337,
+        101,
+        394,
+        113
+      ],
+      "window": [
+        0,
+        0.23,
+        0.36,
+        0.78
+      ]
+    },
+    "age": {
+      "text": "उम्र :",
+      "source_file": "2024-FC-EROLLGEN-S04-49-FinalRoll-Revision2-HIN-1-WI-3.pdf",
+      "source_sha256": "39efadab8bc0909c405cb33f1dcbd9f947b741516e0c1b4f0124778351573a21",
+      "source_page": 3,
+      "source_bbox": [
+        336,
+        118,
+        356,
+        128
+      ],
+      "window": [
+        0,
+        0.33,
+        0.2,
+        0.88
+      ]
+    },
+    "gender": {
+      "text": "लिंग :",
+      "source_file": "2024-FC-EROLLGEN-S04-49-FinalRoll-Revision2-HIN-1-WI-3.pdf",
+      "source_sha256": "39efadab8bc0909c405cb33f1dcbd9f947b741516e0c1b4f0124778351573a21",
+      "source_page": 3,
+      "source_bbox": [
+        373,
+        115,
+        400,
+        127
+      ],
+      "window": [
+        0.1,
+        0.33,
+        0.48,
+        0.88
+      ]
+    }
+  }
+}

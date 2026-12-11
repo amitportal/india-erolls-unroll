@@ -1,0 +1,87 @@
+{
+  "model_card": {
+    "training": "frozen visual encoder, role-conditioned projections with supervised CTC",
+    "label_source": "provisional_diu_csv",
+    "backbone": "unroll_eng_base_v1",
+    "selected_epoch": 8,
+    "train_ac": 4,
+    "dev_ac": 5,
+    "test_ac": [
+      17,
+      55
+    ],
+    "examples_per_ac": {
+      "4": 27749,
+      "5": 8250,
+      "17": 8357,
+      "55": 8348
+    },
+    "role_selection": {
+      "name": "base",
+      "relative_name": "base",
+      "house_no": "adapted",
+      "age": "adapted",
+      "gender": "adapted"
+    },
+    "weights_sha256": "908eb43ecdcbb97577fbee7cb06c1bcf143306b5182061be7940fc261079fec6",
+    "weights_bytes": 1093392,
+    "backbone_weights_sha256": "e4547fd794c6ea1550ec813de62c1e8f83c42e89da84df72c648a8783f94ff5a",
+    "layout_profile": "eci_ge_2024_eng",
+    "layout_profile_version": 2
+  },
+  "held_out_crops_16705": {
+    "total_fields": 16705,
+    "multiline_fields": 85,
+    "target_codepoints": 114668,
+    "base": {
+      "exact": 13967,
+      "exact_pct": 83.61,
+      "space_insensitive_exact": 15762,
+      "multiline_exact": 63,
+      "codepoint_edits": 7861
+    },
+    "fitted_all_five": {
+      "exact": 14242,
+      "exact_pct": 85.26,
+      "multiline_exact": 62,
+      "codepoint_edits": 4904
+    },
+    "selected_by_role": {
+      "exact": 14660,
+      "exact_pct": 87.76,
+      "space_insensitive_exact": 16084,
+      "multiline_exact": 64,
+      "codepoint_edits": 4550
+    }
+  },
+  "line_ownership_audit": {
+    "audited_multiline_fields": 54,
+    "genuine_wraps_retained": 38,
+    "false_relative_merges_fixed": 16
+  },
+  "complete_rolls_2_pdfs": {
+    "pdfs": [
+      "2025-EROLLGEN-U05-17-FinalRoll-Revision1-ENG-1-WI.pdf",
+      "2025-EROLLGEN-U05-55-FinalRoll-Revision1-ENG-6-WI.pdf"
+    ],
+    "pages": 86,
+    "detected_boxes": 2298,
+    "aligned_boxes": 1787,
+    "aligned_fields": 8886,
+    "base": {
+      "exact_fields": 7403,
+      "codepoint_edits": 4247,
+      "wall_time_s": 24.64
+    },
+    "selected_visual": {
+      "exact_fields": 7728,
+      "codepoint_edits": 2761,
+      "wall_time_s": 24.78
+    },
+    "two_reader_routing": {
+      "exact_fields": 7578,
+      "codepoint_edits": 3902,
+      "wall_time_s": 28.27
+    }
+  }
+}

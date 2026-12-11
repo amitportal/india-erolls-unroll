@@ -1,0 +1,237 @@
+{
+  "audited_at_utc": "2026-12-10T23:35:41.977347+00:00",
+  "corpus": "Gujarat GE 2024 Final Roll Revision 2 (S06-2024-GEN-FIR, 48,211 cached covers across 182 ACs)",
+  "eleven_rule_overflow_recovery": {
+    "total_previously_unsupported": 16,
+    "recovered_layout": 16,
+    "counts_status_not_on_page": 16,
+    "printed_numbers_agree": 16,
+    "valid_gujarat_pin": 16,
+    "cases": [
+      {
+        "ac": 9,
+        "pc": 2,
+        "part": 256,
+        "source_pdf": "2024-FC-EROLLGEN-S06-9-FinalRoll-Revision2-GUJ-256-WI.pdf",
+        "status": "needs_review",
+        "counts_status": "not_on_page",
+        "identity": "printed_numbers_agree",
+        "pin_code": "385505",
+        "located_fields": 19,
+        "station_name": "નાંદોત્રા ઠાકોરવાસ-3"
+      },
+      {
+        "ac": 46,
+        "pc": 7,
+        "part": 178,
+        "source_pdf": "2024-FC-EROLLGEN-S06-46-FinalRoll-Revision2-GUJ-178-WI.pdf",
+        "status": "needs_review",
+        "counts_status": "not_on_page",
+        "identity": "printed_numbers_agree",
+        "pin_code": "382350",
+        "located_fields": 19,
+        "station_name": "ઓઢવ-55"
+      },
+      {
+        "ac": 48,
+        "pc": 7,
+        "part": 159,
+        "source_pdf": "2024-FC-EROLLGEN-S06-48-FinalRoll-Revision2-GUJ-159-WI.pdf",
+        "status": "needs_review",
+        "counts_status": "not_on_page",
+        "identity": "printed_numbers_agree",
+        "pin_code": "382345",
+        "located_fields": 19,
+        "station_name": "ઠકકરનગર- ૩૬"
+      },
+      {
+        "ac": 52,
+        "pc": 8,
+        "part": 105,
+        "source_pdf": "2024-FC-EROLLGEN-S06-52-FinalRoll-Revision2-GUJ-105-WI.pdf",
+        "status": "needs_review",
+        "counts_status": "not_on_page",
+        "identity": "printed_numbers_agree",
+        "pin_code": "380001",
+        "located_fields": 19,
+        "station_name": "ખાડીયા-2"
+      },
+      {
+        "ac": 60,
+        "pc": 9,
+        "part": 8,
+        "source_pdf": "2024-FC-EROLLGEN-S06-60-FinalRoll-Revision2-GUJ-8-WI.pdf",
+        "status": "needs_review",
+        "counts_status": "not_on_page",
+        "identity": "printed_numbers_agree",
+        "pin_code": "363780",
+        "located_fields": 19,
+        "station_name": "ઝાડીયાણા-૧"
+      },
+      {
+        "ac": 69,
+        "pc": 10,
+        "part": 15,
+        "source_pdf": "2024-FC-EROLLGEN-S06-69-FinalRoll-Revision2-GUJ-15-WI.pdf",
+        "status": "needs_review",
+        "counts_status": "not_on_page",
+        "identity": "printed_numbers_agree",
+        "pin_code": "360007",
+        "located_fields": 19,
+        "station_name": "આર એમ સી વોર્ડ નં. ૧, રૈયા - ૯"
+      },
+      {
+        "ac": 69,
+        "pc": 10,
+        "part": 78,
+        "source_pdf": "2024-FC-EROLLGEN-S06-69-FinalRoll-Revision2-GUJ-78-WI.pdf",
+        "status": "needs_review",
+        "counts_status": "not_on_page",
+        "identity": "printed_numbers_agree",
+        "pin_code": "360007",
+        "located_fields": 19,
+        "station_name": "આર એમ સી વોર્ડ નં: ર, રૈયા - ૪૯"
+      },
+      {
+        "ac": 69,
+        "pc": 10,
+        "part": 164,
+        "source_pdf": "2024-FC-EROLLGEN-S06-69-FinalRoll-Revision2-GUJ-164-WI.pdf",
+        "status": "needs_review",
+        "counts_status": "not_on_page",
+        "identity": "printed_numbers_agree",
+        "pin_code": "360005",
+        "located_fields": 19,
+        "station_name": "આર એમ સી વોર્ડ નં ૧૦, નાનામવા-૪"
+      },
+      {
+        "ac": 70,
+        "pc": 10,
+        "part": 118,
+        "source_pdf": "2024-FC-EROLLGEN-S06-70-FinalRoll-Revision2-GUJ-118-WI.pdf",
+        "status": "needs_review",
+        "counts_status": "not_on_page",
+        "identity": "printed_numbers_agree",
+        "pin_code": "360002",
+        "located_fields": 19,
+        "station_name": "આર એમ,સી શાળા નં. 52-1/6"
+      },
+      {
+        "ac": 70,
+        "pc": 10,
+        "part": 123,
+        "source_pdf": "2024-FC-EROLLGEN-S06-70-FinalRoll-Revision2-GUJ-123-WI.pdf",
+        "status": "needs_review",
+        "counts_status": "not_on_page",
+        "identity": "printed_numbers_agree",
+        "pin_code": "360002",
+        "located_fields": 19,
+        "station_name": "ચતુર્વેદી મચ્છુકઠીયા મોઢ બ્રાહમણ વિદ્યાર્થી ભુવન-2/2"
+      },
+      {
+        "ac": 74,
+        "pc": 11,
+        "part": 200,
+        "source_pdf": "2024-FC-EROLLGEN-S06-74-FinalRoll-Revision2-GUJ-200-WI.pdf",
+        "status": "needs_review",
+        "counts_status": "not_on_page",
+        "identity": "printed_numbers_agree",
+        "pin_code": "360370",
+        "located_fields": 19,
+        "station_name": "જેતપુર-69"
+      },
+      {
+        "ac": 79,
+        "pc": 12,
+        "part": 90,
+        "source_pdf": "2024-FC-EROLLGEN-S06-79-FinalRoll-Revision2-GUJ-90-WI.pdf",
+        "status": "needs_review",
+        "counts_status": "not_on_page",
+        "identity": "printed_numbers_agree",
+        "pin_code": "361001",
+        "located_fields": 19,
+        "station_name": "જામનગર-90 રણજીત રોડ0"
+      },
+      {
+        "ac": 142,
+        "pc": 20,
+        "part": 127,
+        "source_pdf": "2024-FC-EROLLGEN-S06-142-FinalRoll-Revision2-GUJ-127-WI.pdf",
+        "status": "needs_review",
+        "counts_status": "not_on_page",
+        "identity": "printed_numbers_agree",
+        "pin_code": "390002",
+        "located_fields": 19,
+        "station_name": "છાણી-પ"
+      },
+      {
+        "ac": 143,
+        "pc": 20,
+        "part": 246,
+        "source_pdf": "2024-FC-EROLLGEN-S06-143-FinalRoll-Revision2-GUJ-246-WI.pdf",
+        "status": "needs_review",
+        "counts_status": "not_on_page",
+        "identity": "printed_numbers_agree",
+        "pin_code": "390001",
+        "located_fields": 19,
+        "station_name": "વડોદરા કસ્બા-૭૬"
+      },
+      {
+        "ac": 144,
+        "pc": 20,
+        "part": 70,
+        "source_pdf": "2024-FC-EROLLGEN-S06-144-FinalRoll-Revision2-GUJ-70-WI.pdf",
+        "status": "needs_review",
+        "counts_status": "not_on_page",
+        "identity": "printed_numbers_agree",
+        "pin_code": "390018",
+        "located_fields": 19,
+        "station_name": "નનાગરવાડા- રર"
+      },
+      {
+        "ac": 162,
+        "pc": 24,
+        "part": 8,
+        "source_pdf": "2024-FC-EROLLGEN-S06-162-FinalRoll-Revision2-GUJ-8-WI.pdf",
+        "status": "needs_review",
+        "counts_status": "not_on_page",
+        "identity": "printed_numbers_agree",
+        "pin_code": "395010",
+        "located_fields": 19,
+        "station_name": "કરંજ-૮"
+      }
+    ]
+  },
+  "shifted_geography_column_recovery": {
+    "total_previously_missing_ge1_geo_field": 98,
+    "all_5_geo_located_before": 0,
+    "all_5_geo_located_after": 98,
+    "per_field_located_before": {
+      "main_town_village": 19,
+      "police_station": 19,
+      "pin_code": 7
+    },
+    "per_field_located_after": {
+      "main_town_village": 98,
+      "police_station": 98,
+      "subdistrict": 98,
+      "district": 98,
+      "pin_code": 98
+    },
+    "per_field_parsed_after": {
+      "main_town_village": 98,
+      "police_station": 98,
+      "subdistrict": 98,
+      "district": 98,
+      "pin_code": 92
+    },
+    "valid_gujarat_pin_after": 87
+  },
+  "statewide_totals_after_fixes": {
+    "total_covers": 48211,
+    "located_covers_before": 48195,
+    "located_covers_after": 48211,
+    "layout_recall_before_pct": 99.9668,
+    "layout_recall_after_pct": 100.0
+  }
+}

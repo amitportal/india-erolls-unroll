@@ -1,0 +1,34 @@
+{
+  "description": "Single-thread CPU benchmark across 39 real ECI first-page covers (35 outside prototype sources) + 4 non-cover rejection checks.",
+  "non_cover_rejected": "4/4",
+  "elector_total_exact": "38/38",
+  "languages": {
+    "en": {
+      "covers": 20,
+      "outside_prototype": 18,
+      "ac_exact": 20,
+      "part_exact": 20,
+      "grid_ms_median": 1.16,
+      "grid_and_labels_ms_median": 39.21,
+      "pdf_to_result_ms_median": 339.0
+    },
+    "hi": {
+      "covers": 1,
+      "outside_prototype": 0,
+      "ac_exact": 1,
+      "part_exact": 1,
+      "grid_ms_median": 1.05,
+      "grid_and_labels_ms_median": 23.13,
+      "pdf_to_result_ms_median": 410.6
+    },
+    "gu": {
+      "covers": 18,
+      "outside_prototype": 17,
+      "ac_exact": 18,
+      "part_exact": 18,
+      "grid_ms_median": 1.25,
+      "grid_and_labels_ms_median": 21.89,
+      "pdf_to_result_ms_median": 491.3
+    }
+  }
+}

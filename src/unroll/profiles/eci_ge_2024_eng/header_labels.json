@@ -1,0 +1,309 @@
+{
+  "train": [
+    {
+      "pdf": "unroll/.sample/eroll_samples/2024-FC-EROLLGEN-S13-185-FinalRoll-Revision2-ENG-4-WI.pdf",
+      "pages": {
+        "4": {
+          "assembly": "185-MALABAR HILL",
+          "part": "4",
+          "section": "1-Mun.H.No.2-B Sheela Apartment, Bhulabhai Desai Road, Cumballa Hill, ."
+        },
+        "12": {
+          "section": "2-Mun.H.No.2-A Damodar Bhuvan, Bhulabhai Desai Road, Cumballa Hill, ."
+        },
+        "17": {
+          "section": "4-Mun.H.No.10 Bhavani Apartment (Kasturba Building), Bhulabhai Desai Road, Cumballa Hill, ."
+        },
+        "20": {
+          "section": "5-Mun.H.No.12 Moolji Jetha Sanitorium, Bhulabhai Desai Road, Cumballa Hill, ."
+        },
+        "24": {
+          "section": "7-Mun.H.No.14 Jaykar Building, Bhulabhai Desai Road, Cumballa Hill, ."
+        },
+        "32": {
+          "section": "11-Mun.H.No.24 Vidyarthi Ashram, Mahalaxmi Temple Compound, Bhulabhai Desai Road, Cumballa Hill, ."
+        },
+        "34": {
+          "section": "12-Hajiali Sevasadan Hsg. Soc., Mahalaxmi Temple Compound, Bhulabhai Desai Road, Cumballa Hill, ."
+        },
+        "36": {
+          "section": "13-Mun.H.No.1 Shrikant Awasthi Maruti Temple, Mahalaxmi Temple Compound, Bhulabhai Desai Road, Cumballa Hill, ."
+        },
+        "39": {
+          "section": "15-Mun.H.No.5 Ramdas Bhansali Chawl, Mahalaxmi Temple Compound, Bhulabhai Desai Road, Cumballa Hill, ."
+        },
+        "46": {
+          "section": "19-Mun.H.No.9 Harish Niwas-B, Mahalaxmi Temple Compound, Bhulabhai Desai Road, Cumballa Hill, ."
+        },
+        "52": {
+          "section": "24-Motibai Thackersey Building, Mahalaxmi Temple Compound, Bhulabhai Desai Road, Cumballa Hill, ."
+        },
+        "55": {
+          "section": "999-Overseas Elector"
+        },
+        "56": {
+          "additions": "1 (07-08-2024 30-08-2024 )"
+        },
+        "57": {
+          "additions": "2 (31-08-2024 29-10-2024 )"
+        }
+      }
+    },
+    {
+      "pdf": "unroll/.local/delhi-2025-eng/pdfs/2025-EROLLGEN-U05-4-FinalRoll-Revision1-ENG-1-WI.pdf",
+      "pages": {
+        "3": {
+          "section": "1-DURGA WALI GALI SHADI NAGAR ,AZAD PUR",
+          "assembly": "4-ADARSH NAGAR",
+          "part": "1"
+        },
+        "8": {
+          "section": "2-RAILWAY ROAD SHADI NAGAR ,AZAD PUR"
+        }
+      }
+    },
+    {
+      "pdf": "unroll/.local/delhi-2025-eng/pdfs/2025-EROLLGEN-U05-4-FinalRoll-Revision1-ENG-19-WI.pdf",
+      "pages": {
+        "3": {
+          "section": "1-JHUGGI NEAR RAILWAY LINE ,VILLAGE BHAROLA",
+          "assembly": "4-ADARSH NAGAR",
+          "part": "19"
+        },
+        "8": {
+          "section": "2-GALI BEHIND GT KARNAL ROADVILLAGE BHAROLA"
+        },
+        "20": {
+          "section": "3-GALI BEHIND BUS STAND ,VILLAGE BHAROLA"
+        },
+        "26": {
+          "section": "4-DDA FLATS A BLOCK ,VILLAGE BHAROLA"
+        }
+      }
+    },
+    {
+      "pdf": "unroll/.local/delhi-2025-eng/pdfs/2025-EROLLGEN-U05-4-FinalRoll-Revision1-ENG-4-WI.pdf",
+      "pages": {
+        "3": {
+          "section": "1-NEAR STATION SHADI NAGAR ,AZAD PUR",
+          "assembly": "4-ADARSH NAGAR",
+          "part": "4"
+        },
+        "20": {
+          "section": "2-NEAR RAILWAY STATION SHADI NAGAR ,AZAD PUR"
+        },
+        "26": {
+          "section": "3-NEAR PATHWARI MATA SHADI NAGAR ,AZAD PUR"
+        }
+      }
+    },
+    {
+      "pdf": "unroll/.local/delhi-2025-eng/pdfs/2025-EROLLGEN-U05-5-FinalRoll-Revision1-ENG-2-WI.pdf",
+      "pages": {
+        "3": {
+          "section": "1-BLOCK - B RANA PARK ,VILL.SIRAS PUR",
+          "assembly": "5-BADLI",
+          "part": "2"
+        },
+        "15": {
+          "section": "2-BLOCK - D RANA PARK,SIRAS PUR"
+        },
+        "20": {
+          "section": "3-BLOCK - M RANA PARK,SIRAS PUR"
+        }
+      }
+    },
+    {
+      "pdf": "unroll/.local/delhi-2025-eng/pdfs/2025-EROLLGEN-U05-5-FinalRoll-Revision1-ENG-10-WI.pdf",
+      "pages": {
+        "3": {
+          "section": "1-GALI NO-1,JEEVAN PARK,SIRAS PUR",
+          "assembly": "5-BADLI",
+          "part": "10"
+        }
+      }
+    },
+    {
+      "pdf": "unroll/.local/delhi-2025-eng/pdfs/2025-EROLLGEN-U05-5-FinalRoll-Revision1-ENG-11-WI.pdf",
+      "pages": {
+        "3": {
+          "section": "1-GALI NO-2,JEEVAN PARK,SIRAS PUR",
+          "assembly": "5-BADLI",
+          "part": "11"
+        },
+        "4": {
+          "section": "2-GALI NO-3&4,JEEVAN PARKSIRAS PUR"
+        },
+        "15": {
+          "section": "3-GALI NO-5,JEEVAN PARKSIRAS PUR"
+        },
+        "20": {
+          "section": "4-GALI NO-6,JEEVAN PARK,SIRAS PUR"
+        }
+      }
+    },
+    {
+      "pdf": "unroll/.local/delhi-2025-eng/pdfs/2025-EROLLGEN-U05-5-FinalRoll-Revision1-ENG-14-WI.pdf",
+      "pages": {
+        "3": {
+          "section": "1-GALI NO-15,JEEVAN PARK,SIRAS PUR",
+          "assembly": "5-BADLI",
+          "part": "14"
+        }
+      }
+    },
+    {
+      "pdf": "unroll/.local/delhi-2025-eng/pdfs/2025-EROLLGEN-U05-4-FinalRoll-Revision1-ENG-2-WI.pdf",
+      "pages": {
+        "3": {
+          "part": "2"
+        }
+      }
+    },
+    {
+      "pdf": "unroll/.local/delhi-2025-eng/pdfs/2025-EROLLGEN-U05-4-FinalRoll-Revision1-ENG-3-WI.pdf",
+      "pages": {
+        "3": {
+          "part": "3"
+        }
+      }
+    },
+    {
+      "pdf": "unroll/.local/delhi-2025-eng/pdfs/2025-EROLLGEN-U05-4-FinalRoll-Revision1-ENG-5-WI.pdf",
+      "pages": {
+        "3": {
+          "part": "5"
+        }
+      }
+    },
+    {
+      "pdf": "unroll/.local/delhi-2025-eng/pdfs/2025-EROLLGEN-U05-4-FinalRoll-Revision1-ENG-6-WI.pdf",
+      "pages": {
+        "3": {
+          "part": "6"
+        }
+      }
+    },
+    {
+      "pdf": "unroll/.local/delhi-2025-eng/pdfs/2025-EROLLGEN-U05-4-FinalRoll-Revision1-ENG-7-WI.pdf",
+      "pages": {
+        "3": {
+          "part": "7"
+        }
+      }
+    },
+    {
+      "pdf": "unroll/.local/delhi-2025-eng/pdfs/2025-EROLLGEN-U05-4-FinalRoll-Revision1-ENG-8-WI.pdf",
+      "pages": {
+        "3": {
+          "part": "8"
+        }
+      }
+    },
+    {
+      "pdf": "unroll/.local/delhi-2025-eng/pdfs/2025-EROLLGEN-U05-4-FinalRoll-Revision1-ENG-9-WI.pdf",
+      "pages": {
+        "3": {
+          "part": "9"
+        }
+      }
+    },
+    {
+      "pdf": "unroll/.local/delhi-2025-eng/pdfs/2025-EROLLGEN-U05-4-FinalRoll-Revision1-ENG-10-WI.pdf",
+      "pages": {
+        "3": {
+          "part": "10"
+        }
+      }
+    },
+    {
+      "pdf": "unroll/.local/delhi-2025-eng/pdfs/2025-EROLLGEN-U05-4-FinalRoll-Revision1-ENG-11-WI.pdf",
+      "pages": {
+        "3": {
+          "part": "11"
+        }
+      }
+    },
+    {
+      "pdf": "unroll/.local/delhi-2025-eng/pdfs/2025-EROLLGEN-U05-4-FinalRoll-Revision1-ENG-12-WI.pdf",
+      "pages": {
+        "3": {
+          "part": "12"
+        }
+      }
+    },
+    {
+      "pdf": "unroll/.local/delhi-2025-eng/pdfs/2025-EROLLGEN-U05-4-FinalRoll-Revision1-ENG-14-WI.pdf",
+      "pages": {
+        "3": {
+          "part": "14"
+        }
+      }
+    },
+    {
+      "pdf": "unroll/.local/delhi-2025-eng/pdfs/2025-EROLLGEN-U05-4-FinalRoll-Revision1-ENG-15-WI.pdf",
+      "pages": {
+        "3": {
+          "part": "15"
+        }
+      }
+    },
+    {
+      "pdf": "unroll/.local/delhi-2025-eng/pdfs/2025-EROLLGEN-U05-4-FinalRoll-Revision1-ENG-16-WI.pdf",
+      "pages": {
+        "3": {
+          "part": "16"
+        }
+      }
+    },
+    {
+      "pdf": "unroll/.local/delhi-2025-eng/pdfs/2025-EROLLGEN-U05-4-FinalRoll-Revision1-ENG-17-WI.pdf",
+      "pages": {
+        "3": {
+          "part": "17"
+        }
+      }
+    },
+    {
+      "pdf": "unroll/.local/delhi-2025-eng/pdfs/2025-EROLLGEN-U05-4-FinalRoll-Revision1-ENG-18-WI.pdf",
+      "pages": {
+        "3": {
+          "part": "18"
+        }
+      }
+    },
+    {
+      "pdf": "unroll/.local/delhi-2025-eng/pdfs/2025-EROLLGEN-U05-4-FinalRoll-Revision1-ENG-20-WI.pdf",
+      "pages": {
+        "3": {
+          "part": "20"
+        }
+      }
+    }
+  ],
+  "test": [
+    {
+      "pdf": "unroll/.local/delhi-2025-eng/pdfs/2025-EROLLGEN-U05-17-FinalRoll-Revision1-ENG-1-WI.pdf",
+      "pages": {
+        "3": {
+          "section": "1-SHAHID SUKHDEV NAGAR, JHUGGIES A-BLOCK,INDUSTRIAL AREA WAZIRPUR",
+          "assembly": "17-WAZIRPUR",
+          "part": "1"
+        }
+      }
+    },
+    {
+      "pdf": "unroll/.local/delhi-2025-eng/pdfs/2025-EROLLGEN-U05-55-FinalRoll-Revision1-ENG-6-WI.pdf",
+      "pages": {
+        "3": {
+          "section": "1-BLOCK-2,TRILOKPURI",
+          "assembly": "55-TRILOKPURI",
+          "part": "6"
+        },
+        "26": {
+          "section": "2-BLOCK-3,TRILOKPURI"
+        }
+      }
+    }
+  ]
+}

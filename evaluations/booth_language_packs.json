@@ -1,0 +1,75 @@
+{
+  "packs": [
+    {
+      "name": "bihar.json.gz",
+      "script": "Latn",
+      "distinct_patterns": 61107,
+      "bytes": 38120
+    },
+    {
+      "name": "delhi.json.gz",
+      "script": "Latn",
+      "distinct_patterns": 2255,
+      "bytes": 8800
+    },
+    {
+      "name": "delhi-ceo-2024.json.gz",
+      "script": "Latn",
+      "distinct_patterns": 2313,
+      "bytes": 9522
+    },
+    {
+      "name": "gujarat.json.gz",
+      "script": "Latn",
+      "distinct_patterns": 41546,
+      "bytes": 27739
+    },
+    {
+      "name": "gujarat-with-2017.json.gz",
+      "script": "Latn",
+      "distinct_patterns": 46888,
+      "bytes": 29178
+    },
+    {
+      "name": "maharashtra.json.gz",
+      "script": "Latn",
+      "distinct_patterns": 56138,
+      "bytes": 47799
+    },
+    {
+      "name": "uttar-pradesh-with-2017.json.gz",
+      "script": "Latn",
+      "distinct_patterns": 135777,
+      "bytes": 51891
+    },
+    {
+      "name": "bihar-deva.json.gz",
+      "script": "Deva",
+      "distinct_patterns": 56049,
+      "bytes": 76409
+    },
+    {
+      "name": "uttar-pradesh-deva.json.gz",
+      "script": "Deva",
+      "distinct_patterns": 105579,
+      "bytes": 102959
+    }
+  ],
+  "hindi_muzaffarpur_16_crops": {
+    "target_codepoints": 913,
+    "visual_beam_exact": 3,
+    "visual_beam_edits": 40,
+    "bihar_lm_exact": 6,
+    "bihar_lm_edits": 36
+  },
+  "hindi_up_heldout_192_rendered": {
+    "clean_visual_exact": 32,
+    "clean_lm_exact": 45,
+    "degraded_visual_exact": 27,
+    "degraded_lm_exact": 38
+  },
+  "devanagari_headline_valley_split_18_dev": {
+    "edits_before": 572,
+    "edits_after": 86
+  }
+}

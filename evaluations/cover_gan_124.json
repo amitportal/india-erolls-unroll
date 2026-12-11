@@ -1,0 +1,201 @@
+{
+  "synthetic_pin_boundary": {
+    "training_examples": 3000,
+    "test_examples_per_group": 1000,
+    "source": "synthetic",
+    "clean": {
+      "fixed_boundary": 0.506,
+      "repeated_separator": 0.941,
+      "ordinary_augmentation": 0.981,
+      "model_selected_hard_examples": 0.979
+    },
+    "degraded": {
+      "fixed_boundary": 0.5,
+      "repeated_separator": 0.916,
+      "ordinary_augmentation": 0.977,
+      "model_selected_hard_examples": 0.977
+    }
+  },
+  "real_gujarat_joint_assignment": {
+    "train_layouts": 950,
+    "train_acs": [
+      1,
+      2,
+      4,
+      5
+    ],
+    "dev_acs": [
+      3
+    ],
+    "test_acs": [
+      6,
+      7,
+      8
+    ],
+    "development": {
+      "split": "development",
+      "count": 40,
+      "methods": {
+        "current": {
+          "correct": 40,
+          "improve": 0,
+          "harm": 0,
+          "unresolved": 0,
+          "wrong_typed": 0
+        },
+        "joint_supervised": {
+          "correct": 40,
+          "improve": 0,
+          "harm": 0,
+          "unresolved": 0,
+          "wrong_typed": 0
+        },
+        "joint_adversarial": {
+          "correct": 40,
+          "improve": 0,
+          "harm": 0,
+          "unresolved": 0,
+          "wrong_typed": 0
+        },
+        "local_separator": {
+          "correct": 40,
+          "improve": 0,
+          "harm": 0,
+          "unresolved": 0,
+          "wrong_typed": 0
+        },
+        "joint_supervised_unconditional": {
+          "correct": 40,
+          "improve": 0,
+          "harm": 0,
+          "unresolved": 0,
+          "wrong_typed": 0
+        },
+        "joint_adversarial_unconditional": {
+          "correct": 40,
+          "improve": 0,
+          "harm": 0,
+          "unresolved": 0,
+          "wrong_typed": 0
+        },
+        "local_separator_unconditional": {
+          "correct": 40,
+          "improve": 0,
+          "harm": 0,
+          "unresolved": 0,
+          "wrong_typed": 0
+        }
+      }
+    },
+    "test": {
+      "split": "test",
+      "count": 75,
+      "methods": {
+        "current": {
+          "correct": 72,
+          "improve": 0,
+          "harm": 0,
+          "unresolved": 1,
+          "wrong_typed": 2
+        },
+        "joint_supervised": {
+          "correct": 73,
+          "improve": 1,
+          "harm": 0,
+          "unresolved": 0,
+          "wrong_typed": 2
+        },
+        "joint_adversarial": {
+          "correct": 73,
+          "improve": 1,
+          "harm": 0,
+          "unresolved": 0,
+          "wrong_typed": 2
+        },
+        "local_separator": {
+          "correct": 73,
+          "improve": 1,
+          "harm": 0,
+          "unresolved": 0,
+          "wrong_typed": 2
+        },
+        "joint_supervised_unconditional": {
+          "correct": 73,
+          "improve": 1,
+          "harm": 0,
+          "unresolved": 0,
+          "wrong_typed": 2
+        },
+        "joint_adversarial_unconditional": {
+          "correct": 73,
+          "improve": 1,
+          "harm": 0,
+          "unresolved": 0,
+          "wrong_typed": 2
+        },
+        "local_separator_unconditional": {
+          "correct": 73,
+          "improve": 1,
+          "harm": 0,
+          "unresolved": 0,
+          "wrong_typed": 2
+        }
+      }
+    },
+    "challenge": {
+      "split": "challenge",
+      "count": 9,
+      "methods": {
+        "current": {
+          "correct": 5,
+          "improve": 0,
+          "harm": 0,
+          "unresolved": 4,
+          "wrong_typed": 0
+        },
+        "joint_supervised": {
+          "correct": 9,
+          "improve": 4,
+          "harm": 0,
+          "unresolved": 0,
+          "wrong_typed": 0
+        },
+        "joint_adversarial": {
+          "correct": 9,
+          "improve": 4,
+          "harm": 0,
+          "unresolved": 0,
+          "wrong_typed": 0
+        },
+        "local_separator": {
+          "correct": 9,
+          "improve": 4,
+          "harm": 0,
+          "unresolved": 0,
+          "wrong_typed": 0
+        },
+        "joint_supervised_unconditional": {
+          "correct": 9,
+          "improve": 4,
+          "harm": 0,
+          "unresolved": 0,
+          "wrong_typed": 0
+        },
+        "joint_adversarial_unconditional": {
+          "correct": 9,
+          "improve": 4,
+          "harm": 0,
+          "unresolved": 0,
+          "wrong_typed": 0
+        },
+        "local_separator_unconditional": {
+          "correct": 9,
+          "improve": 4,
+          "harm": 0,
+          "unresolved": 0,
+          "wrong_typed": 0
+        }
+      }
+    }
+  }
+}

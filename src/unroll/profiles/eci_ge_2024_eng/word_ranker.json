@@ -1,0 +1,590 @@
+{
+  "version": 1,
+  "assets": {
+    "unroll_eng_base_v1": "c47cb12a393efb7a625d60ecdea1066f0389fa25d9bbc0d08b3e3def82418fd0",
+    "unroll_eng_cover_v1": "f6aa0cbdada4cfb311d01cfce40fc020755715fe8ef5cd92a61b3d414e28096d"
+  },
+  "roles": {
+    "name": {
+      "mode": "alternate",
+      "weights": [
+        0.7943712808023508,
+        -0.25327704124061495,
+        0.2617612383977931,
+        0.21317726831249525,
+        0.1308019711773646,
+        -0.22652117780704203,
+        0.5541056566178726,
+        0.039718564040117546,
+        0.0,
+        0.0,
+        1.112567296549206,
+        0.2516481098206747,
+        0.35468783437033363,
+        -0.17310738507641804,
+        -0.012207074441607435,
+        0.5787777975865559,
+        0.039718564040117546,
+        0.0,
+        0.0,
+        -0.03961597458353692
+      ],
+      "threshold": 0
+    },
+    "relative_name": {
+      "mode": "alternate",
+      "weights": [
+        1.675107463548098,
+        -0.016467161427704175,
+        0.15194751052737837,
+        -0.18336783222293354,
+        0.01357789015288749,
+        0.2996368445505114,
+        0.19510893388183267,
+        0.08375537317740492,
+        0.0,
+        0.0,
+        -0.17003718588293143,
+        0.157868885563538,
+        -0.26211321191618037,
+        0.0,
+        0.40004707119251126,
+        0.3170816870652645,
+        0.08375537317740492,
+        0.0,
+        0.0,
+        0.10454335203853948
+      ],
+      "threshold": 0
+    },
+    "house_no": {
+      "mode": "alternate",
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "threshold": 0
+    },
+    "age": {
+      "mode": "primary",
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "threshold": 0
+    },
+    "gender": {
+      "mode": "primary",
+      "weights": [
+        -2.5721268953313756,
+        -0.19398991147392786,
+        -0.015432761371988252,
+        -0.0160757930958211,
+        0.0,
+        -0.1286063447665688,
+        -0.021434390794428125,
+        -0.1286063447665688,
+        0.0,
+        -0.8043852192259865,
+        -0.052141771462928296,
+        -0.030764503460054778,
+        -0.0160757930958211,
+        0.0,
+        -0.1286063447665688,
+        -0.0033727402951974628,
+        -0.1286063447665688,
+        0.0,
+        0.6757788744594178,
+        -0.040122875850289834
+      ],
+      "threshold": 0
+    }
+  },
+  "evaluation": {
+    "label_source": "provisional_diu_csv",
+    "train_ac": 4,
+    "tune_ac": 5,
+    "test_ac": [
+      17,
+      55
+    ],
+    "boxes_per_roll": 160,
+    "fitting_examples": {
+      "name": 51,
+      "relative_name": 52,
+      "house_no": 18,
+      "age": 0,
+      "gender": 413
+    },
+    "cohorts": {
+      "4": {
+        "rolls": [
+          "2025-EROLLGEN-U05-4-FinalRoll-Revision1-ENG-1-WI",
+          "2025-EROLLGEN-U05-4-FinalRoll-Revision1-ENG-16-WI",
+          "2025-EROLLGEN-U05-4-FinalRoll-Revision1-ENG-31-WI",
+          "2025-EROLLGEN-U05-4-FinalRoll-Revision1-ENG-46-WI",
+          "2025-EROLLGEN-U05-4-FinalRoll-Revision1-ENG-62-WI",
+          "2025-EROLLGEN-U05-4-FinalRoll-Revision1-ENG-77-WI",
+          "2025-EROLLGEN-U05-4-FinalRoll-Revision1-ENG-92-WI",
+          "2025-EROLLGEN-U05-4-FinalRoll-Revision1-ENG-108-WI",
+          "2025-EROLLGEN-U05-4-FinalRoll-Revision1-ENG-123-WI",
+          "2025-EROLLGEN-U05-4-FinalRoll-Revision1-ENG-138-WI"
+        ],
+        "input_sha256": {
+          "2025-EROLLGEN-U05-4-FinalRoll-Revision1-ENG-1-WI": {
+            "source_sha256": "f1e5024630195daa9768d7d7ab2bae94cd43135900a54d6ed6c7dccac19bfc1b",
+            "csv_sha256": "cb016003866ef70146a649442329f22aa8e652cc5764fe0b21a808e35f1ddc31"
+          },
+          "2025-EROLLGEN-U05-4-FinalRoll-Revision1-ENG-16-WI": {
+            "source_sha256": "2d7dfbbee8faaa93ad9b75181d60ca945ed78435f3b7bee5ac7d19c2c6281e76",
+            "csv_sha256": "661667850e7faaa553a177ac223a1494cd67b0941a48b3ec3da607928d2be2ef"
+          },
+          "2025-EROLLGEN-U05-4-FinalRoll-Revision1-ENG-31-WI": {
+            "source_sha256": "4960310b3af0da4cc1d5689ecb85ef55954b9b45800093804d486dcd532e3d4e",
+            "csv_sha256": "14fde924e2c325cb24ad8543f6add2b50603ababd6557af4e800d0e09648ece7"
+          },
+          "2025-EROLLGEN-U05-4-FinalRoll-Revision1-ENG-46-WI": {
+            "source_sha256": "d06473859e8eb111273ca6f624e7b44aa3421509bfdd7b64a22797dbca6bfc37",
+            "csv_sha256": "efa89726fe6ee4459550f7e30debed41abc00d9bc6ec7eda65bb4123eff24d18"
+          },
+          "2025-EROLLGEN-U05-4-FinalRoll-Revision1-ENG-62-WI": {
+            "source_sha256": "fc9bb28958d8f2f9138ebc855184ca025e9b9e0fbd1656dff38dca119604e068",
+            "csv_sha256": "073aac3699036591d65f89e48085604111d900f966f7ffff8dfcf84d890e677e"
+          },
+          "2025-EROLLGEN-U05-4-FinalRoll-Revision1-ENG-77-WI": {
+            "source_sha256": "ce02f34d9b9f39073430d10edd04995e546817e8c0243dbdf45f34092c26d6c9",
+            "csv_sha256": "b16b87655ff18fc7084c339f923d4c17816febbb00efa961e0c528711e746939"
+          },
+          "2025-EROLLGEN-U05-4-FinalRoll-Revision1-ENG-92-WI": {
+            "source_sha256": "0383a5621a3be0b93fb7253f6918b560801143c99c5939039125da7fa13c2990",
+            "csv_sha256": "00eade34bd9791273d932b00839db6571b2d473aae6200e0d577b82519183a70"
+          },
+          "2025-EROLLGEN-U05-4-FinalRoll-Revision1-ENG-108-WI": {
+            "source_sha256": "03b9b964845b3674a84a94ca45eeaa17436ab3b323e4bab15da79dfb5e8c9872",
+            "csv_sha256": "d4e22ad70aaa697e4ad563ae8833481747e9c3fe8eb41fce8646ac0ce9e13c26"
+          },
+          "2025-EROLLGEN-U05-4-FinalRoll-Revision1-ENG-123-WI": {
+            "source_sha256": "6c1459844acbbac4971f24402534ca88b0b030097635660ce2879530b389cee6",
+            "csv_sha256": "a9ef22aaf27dcadd355ce2dfa6b1a91cfadd6d6309e95ef1a40a5fca5564ffa2"
+          },
+          "2025-EROLLGEN-U05-4-FinalRoll-Revision1-ENG-138-WI": {
+            "source_sha256": "d9462a9e8dbc5180670aefb67c1ca6a9d726ca184a8e8372b06ecb77243a259b",
+            "csv_sha256": "6b3a76d43406494ee012b75cfc9d169527a8934b0be9e235b6d4c936b5b60039"
+          }
+        },
+        "fields": {
+          "name": {
+            "examples": 1591,
+            "primary_exact": 1405,
+            "alternate_exact": 1448,
+            "selected_exact": 1448,
+            "either_exact": 1452,
+            "selected_alternate": 1591,
+            "primary_space_insensitive": 1423,
+            "selected_space_insensitive": 1450
+          },
+          "relative_name": {
+            "examples": 1567,
+            "primary_exact": 1452,
+            "alternate_exact": 1498,
+            "selected_exact": 1498,
+            "either_exact": 1501,
+            "selected_alternate": 1567,
+            "primary_space_insensitive": 1488,
+            "selected_space_insensitive": 1510
+          },
+          "house_no": {
+            "examples": 1590,
+            "primary_exact": 637,
+            "alternate_exact": 651,
+            "selected_exact": 651,
+            "either_exact": 653,
+            "selected_alternate": 1590,
+            "primary_space_insensitive": 1464,
+            "selected_space_insensitive": 1549
+          },
+          "age": {
+            "examples": 1599,
+            "primary_exact": 1578,
+            "alternate_exact": 1578,
+            "selected_exact": 1578,
+            "either_exact": 1578,
+            "selected_alternate": 0,
+            "primary_space_insensitive": 1578,
+            "selected_space_insensitive": 1578
+          },
+          "gender": {
+            "examples": 1579,
+            "primary_exact": 1475,
+            "alternate_exact": 1074,
+            "selected_exact": 1475,
+            "either_exact": 1481,
+            "selected_alternate": 0,
+            "primary_space_insensitive": 1475,
+            "selected_space_insensitive": 1475
+          }
+        }
+      },
+      "5": {
+        "rolls": [
+          "2025-EROLLGEN-U05-5-FinalRoll-Revision1-ENG-2-WI",
+          "2025-EROLLGEN-U05-5-FinalRoll-Revision1-ENG-23-WI",
+          "2025-EROLLGEN-U05-5-FinalRoll-Revision1-ENG-42-WI",
+          "2025-EROLLGEN-U05-5-FinalRoll-Revision1-ENG-62-WI",
+          "2025-EROLLGEN-U05-5-FinalRoll-Revision1-ENG-102-WI",
+          "2025-EROLLGEN-U05-5-FinalRoll-Revision1-ENG-122-WI",
+          "2025-EROLLGEN-U05-5-FinalRoll-Revision1-ENG-141-WI",
+          "2025-EROLLGEN-U05-5-FinalRoll-Revision1-ENG-160-WI",
+          "2025-EROLLGEN-U05-5-FinalRoll-Revision1-ENG-180-WI",
+          "2025-EROLLGEN-U05-5-FinalRoll-Revision1-ENG-199-WI"
+        ],
+        "input_sha256": {
+          "2025-EROLLGEN-U05-5-FinalRoll-Revision1-ENG-2-WI": {
+            "source_sha256": "54ad6bf8c0d6f18d15849379b94ee1ac67f4cea8d8e621b0a5167ed70f6e65d5",
+            "csv_sha256": "2f7fd97d149283d662c734d99541844f8e9fa86d68ed5786f7f15f9412f279f8"
+          },
+          "2025-EROLLGEN-U05-5-FinalRoll-Revision1-ENG-23-WI": {
+            "source_sha256": "e9b8b53821ad18ee402a4e5791aa9341f692f33c9f3378a9132226c1f53ed4b1",
+            "csv_sha256": "06e9eecf6e885a4bb1d3a0df617ea6dbed1b298f6694c99769d3bbb4eeacb855"
+          },
+          "2025-EROLLGEN-U05-5-FinalRoll-Revision1-ENG-42-WI": {
+            "source_sha256": "f7f3078121dafab60aef8043613b9d2deeea817d1663298b9fc233fdc668997d",
+            "csv_sha256": "3b491e212b2c97495927631629288fe3dedae6c56095bc0b71a00e6f0fbe5e5a"
+          },
+          "2025-EROLLGEN-U05-5-FinalRoll-Revision1-ENG-62-WI": {
+            "source_sha256": "39ca209cb13440363d74f81b6df1f3fa3309139ca67f24742701daf9d03b6450",
+            "csv_sha256": "7a3abbe5f30524f4927cf2c2abd7bb7c879e9c2710f9cb3741015b6b2e4b8065"
+          },
+          "2025-EROLLGEN-U05-5-FinalRoll-Revision1-ENG-102-WI": {
+            "source_sha256": "9fc8a527dce6bdd28b971d83f1f6d1e5593d599456113d156e7e8b74cb19a73d",
+            "csv_sha256": "f524b8794b672b6e6c500bfc39f4cce683dc54de10ffe2a98f6c11ca7fb91bb7"
+          },
+          "2025-EROLLGEN-U05-5-FinalRoll-Revision1-ENG-122-WI": {
+            "source_sha256": "a2130c254d99bc940288b8ff326375f5384a85006b984970954ef6eca8ed8e7d",
+            "csv_sha256": "d6cb39761722f03198e5e1034c38e11b46ef92b01f97fdc3ce740e49b90f832a"
+          },
+          "2025-EROLLGEN-U05-5-FinalRoll-Revision1-ENG-141-WI": {
+            "source_sha256": "8911fdcc7e51d5153754be6cccc424db6c9b6ac7d2bbe026086d88693c779e00",
+            "csv_sha256": "b300a2d55cf61536f8bb1a2267d85a3cc0cb95109a699ee346ac3bd5d6373529"
+          },
+          "2025-EROLLGEN-U05-5-FinalRoll-Revision1-ENG-160-WI": {
+            "source_sha256": "eb4f3cf5e573e10559173ff7d20794363c89432dd635fe96b077985d44cb977c",
+            "csv_sha256": "886b54c87bf5db5be64f97cebe0801dd1442eb947d5bb2b7bd3e673f8e9acb97"
+          },
+          "2025-EROLLGEN-U05-5-FinalRoll-Revision1-ENG-180-WI": {
+            "source_sha256": "045351e03884c82c2d1cf685662f63222ebf577bec120beb84179d16dc567ad7",
+            "csv_sha256": "aefef18e14795dc80f13c1eb114fc03c43d75fc8cbd67faa8acc68285e918e33"
+          },
+          "2025-EROLLGEN-U05-5-FinalRoll-Revision1-ENG-199-WI": {
+            "source_sha256": "ee13b7902ae633698b225ba2fbf4bb0076fd385111d24fec6bb1bc62c9245766",
+            "csv_sha256": "1ee933e3e511059b6e0c2b60d3dec197ae6ac1ddd27ff2239a52e09d0c8789ca"
+          }
+        },
+        "fields": {
+          "name": {
+            "examples": 1595,
+            "primary_exact": 1420,
+            "alternate_exact": 1432,
+            "selected_exact": 1432,
+            "either_exact": 1437,
+            "selected_alternate": 1595,
+            "primary_space_insensitive": 1426,
+            "selected_space_insensitive": 1432
+          },
+          "relative_name": {
+            "examples": 1578,
+            "primary_exact": 1450,
+            "alternate_exact": 1523,
+            "selected_exact": 1523,
+            "either_exact": 1524,
+            "selected_alternate": 1578,
+            "primary_space_insensitive": 1498,
+            "selected_space_insensitive": 1528
+          },
+          "house_no": {
+            "examples": 1599,
+            "primary_exact": 674,
+            "alternate_exact": 684,
+            "selected_exact": 684,
+            "either_exact": 692,
+            "selected_alternate": 1599,
+            "primary_space_insensitive": 1382,
+            "selected_space_insensitive": 1551
+          },
+          "age": {
+            "examples": 1600,
+            "primary_exact": 1597,
+            "alternate_exact": 1597,
+            "selected_exact": 1597,
+            "either_exact": 1597,
+            "selected_alternate": 0,
+            "primary_space_insensitive": 1597,
+            "selected_space_insensitive": 1597
+          },
+          "gender": {
+            "examples": 1597,
+            "primary_exact": 1511,
+            "alternate_exact": 1118,
+            "selected_exact": 1511,
+            "either_exact": 1515,
+            "selected_alternate": 0,
+            "primary_space_insensitive": 1511,
+            "selected_space_insensitive": 1511
+          }
+        }
+      },
+      "17": {
+        "rolls": [
+          "2025-EROLLGEN-U05-17-FinalRoll-Revision1-ENG-1-WI",
+          "2025-EROLLGEN-U05-17-FinalRoll-Revision1-ENG-8-WI",
+          "2025-EROLLGEN-U05-17-FinalRoll-Revision1-ENG-16-WI",
+          "2025-EROLLGEN-U05-17-FinalRoll-Revision1-ENG-24-WI",
+          "2025-EROLLGEN-U05-17-FinalRoll-Revision1-ENG-32-WI",
+          "2025-EROLLGEN-U05-17-FinalRoll-Revision1-ENG-40-WI",
+          "2025-EROLLGEN-U05-17-FinalRoll-Revision1-ENG-48-WI",
+          "2025-EROLLGEN-U05-17-FinalRoll-Revision1-ENG-55-WI",
+          "2025-EROLLGEN-U05-17-FinalRoll-Revision1-ENG-105-WI",
+          "2025-EROLLGEN-U05-17-FinalRoll-Revision1-ENG-113-WI"
+        ],
+        "input_sha256": {
+          "2025-EROLLGEN-U05-17-FinalRoll-Revision1-ENG-1-WI": {
+            "source_sha256": "09f4ef21ab3fd080ce588736abbc04099f49d475c8d6ef396f2d795f95eddcb6",
+            "csv_sha256": "6864322a0e72b66643f2ea2f26e1b2ada736e1d6b1b098fb158442ff57c78062"
+          },
+          "2025-EROLLGEN-U05-17-FinalRoll-Revision1-ENG-8-WI": {
+            "source_sha256": "b18e65a0b457acd36676100db286a858841ccd0b49eae3abf903a8c5315c00c9",
+            "csv_sha256": "895415e92cae68f9f4e115729d202be8230a56f5d2e6f27f8ece7460660f84fa"
+          },
+          "2025-EROLLGEN-U05-17-FinalRoll-Revision1-ENG-16-WI": {
+            "source_sha256": "fa3c0af88e3b8eea20a78b24e62b2d9b1138d28a32230e9390cec26990f4ac27",
+            "csv_sha256": "f5600d9d9dd47b77c153dbda4b78ed1eb553def230e29f7c610f88debf9fefbc"
+          },
+          "2025-EROLLGEN-U05-17-FinalRoll-Revision1-ENG-24-WI": {
+            "source_sha256": "891ffbeec7e0c37fd69ae60a93321588209de971cbfc0ffb04a4f657ec9ddde7",
+            "csv_sha256": "97826a1229656114fed5f9322353fc507be5c1ad7d999377e7ce9a1d589f64c5"
+          },
+          "2025-EROLLGEN-U05-17-FinalRoll-Revision1-ENG-32-WI": {
+            "source_sha256": "a19d7219e138549adeb10fa91b94dbd0ce2cef4fe2b0dce1473a2493e6b803c2",
+            "csv_sha256": "0fbbe757798ef049dea380aed39dc4c0c253c2afb2f09aacbeed1ec5f41b8f69"
+          },
+          "2025-EROLLGEN-U05-17-FinalRoll-Revision1-ENG-40-WI": {
+            "source_sha256": "d82b6b7082df8dec2612bdcc82db49df5eec8e4b2b8733be0a17121f12663b34",
+            "csv_sha256": "9709b0675e43d074190d5bd3ebc49c6ed833359932d5c83d509cdd9c553d6eb6"
+          },
+          "2025-EROLLGEN-U05-17-FinalRoll-Revision1-ENG-48-WI": {
+            "source_sha256": "69369fb311c443ad08e7132aab0090236eaded820ea66842baf91762d260486d",
+            "csv_sha256": "1adf0bb41e2239dc2bd49dc11a5f0c14f88cbe0838ce5bd2a2a33b925ffd9a1e"
+          },
+          "2025-EROLLGEN-U05-17-FinalRoll-Revision1-ENG-55-WI": {
+            "source_sha256": "b03e5117e3b0da35ca339761ca6f098d8ca5e3c4c6569c011cadc4648f8b6bf7",
+            "csv_sha256": "b314267b4ee22fdafad749df667acd171febb2418111f804889d883cccb8f9d8"
+          },
+          "2025-EROLLGEN-U05-17-FinalRoll-Revision1-ENG-105-WI": {
+            "source_sha256": "89416b24149c41b8f6e2b0be9dc0f02719e16cc66411211b4baebe4a6c9c0226",
+            "csv_sha256": "34dc18172aa99a91c05f5b6766f51698803746d6bb6a1812b56d0208967af788"
+          },
+          "2025-EROLLGEN-U05-17-FinalRoll-Revision1-ENG-113-WI": {
+            "source_sha256": "b96e59775c26e1ca9bf2379fc9d59703c1213d743ea34daf3c326ba23d5adff2",
+            "csv_sha256": "d5f46fb459a7236269c65a59b4d527199886088c3d4a7ab3fd14ef217320e9aa"
+          }
+        },
+        "fields": {
+          "name": {
+            "examples": 1595,
+            "primary_exact": 1361,
+            "alternate_exact": 1391,
+            "selected_exact": 1391,
+            "either_exact": 1391,
+            "selected_alternate": 1595,
+            "primary_space_insensitive": 1391,
+            "selected_space_insensitive": 1409
+          },
+          "relative_name": {
+            "examples": 1581,
+            "primary_exact": 1367,
+            "alternate_exact": 1491,
+            "selected_exact": 1491,
+            "either_exact": 1505,
+            "selected_alternate": 1581,
+            "primary_space_insensitive": 1508,
+            "selected_space_insensitive": 1543
+          },
+          "house_no": {
+            "examples": 1595,
+            "primary_exact": 179,
+            "alternate_exact": 196,
+            "selected_exact": 196,
+            "either_exact": 196,
+            "selected_alternate": 1595,
+            "primary_space_insensitive": 1360,
+            "selected_space_insensitive": 1570
+          },
+          "age": {
+            "examples": 1600,
+            "primary_exact": 1591,
+            "alternate_exact": 1591,
+            "selected_exact": 1591,
+            "either_exact": 1591,
+            "selected_alternate": 0,
+            "primary_space_insensitive": 1591,
+            "selected_space_insensitive": 1591
+          },
+          "gender": {
+            "examples": 1591,
+            "primary_exact": 1498,
+            "alternate_exact": 1144,
+            "selected_exact": 1498,
+            "either_exact": 1505,
+            "selected_alternate": 0,
+            "primary_space_insensitive": 1498,
+            "selected_space_insensitive": 1498
+          }
+        }
+      },
+      "55": {
+        "rolls": [
+          "2025-EROLLGEN-U05-55-FinalRoll-Revision1-ENG-1-WI",
+          "2025-EROLLGEN-U05-55-FinalRoll-Revision1-ENG-3-WI",
+          "2025-EROLLGEN-U05-55-FinalRoll-Revision1-ENG-6-WI",
+          "2025-EROLLGEN-U05-55-FinalRoll-Revision1-ENG-8-WI",
+          "2025-EROLLGEN-U05-55-FinalRoll-Revision1-ENG-11-WI",
+          "2025-EROLLGEN-U05-55-FinalRoll-Revision1-ENG-13-WI",
+          "2025-EROLLGEN-U05-55-FinalRoll-Revision1-ENG-16-WI",
+          "2025-EROLLGEN-U05-55-FinalRoll-Revision1-ENG-18-WI",
+          "2025-EROLLGEN-U05-55-FinalRoll-Revision1-ENG-21-WI",
+          "2025-EROLLGEN-U05-55-FinalRoll-Revision1-ENG-23-WI"
+        ],
+        "input_sha256": {
+          "2025-EROLLGEN-U05-55-FinalRoll-Revision1-ENG-1-WI": {
+            "source_sha256": "2f5f75f87df280f98c6d8f5b05ddb925b28cdd2883ea71991b5c6fe154c41e1a",
+            "csv_sha256": "331fea25af5de324c5655fe6a270d4965e7b40a8cc618a704e59c00c4a11fa6d"
+          },
+          "2025-EROLLGEN-U05-55-FinalRoll-Revision1-ENG-3-WI": {
+            "source_sha256": "4ddbbfed8c14795e2112de78e0fa028539b083800eeec71a48cc7b5353cec1da",
+            "csv_sha256": "9edf394b2fd18f7d1081be4f857e4adca6467beb0a23b29723b6b1685d1aab00"
+          },
+          "2025-EROLLGEN-U05-55-FinalRoll-Revision1-ENG-6-WI": {
+            "source_sha256": "21c495ff540097717b7af094c22bd6901c759dd9b144a7861355736f75c3e162",
+            "csv_sha256": "4593fec1a0b640828e934b123abe9b00c9874fdf315d21f15fe2dfa55b260215"
+          },
+          "2025-EROLLGEN-U05-55-FinalRoll-Revision1-ENG-8-WI": {
+            "source_sha256": "76f54086285d299bad46b186bf1fbbc8bae7dc4c4674e877d7000164eee82171",
+            "csv_sha256": "78f8c683021947014aacb505d1dd30ebd08bd3a8cf01599832281e2714240008"
+          },
+          "2025-EROLLGEN-U05-55-FinalRoll-Revision1-ENG-11-WI": {
+            "source_sha256": "76b1542541bffdb49edbd774431a4de0b69d784ea632e53ab0f430288001c05e",
+            "csv_sha256": "beb4a21bf5e272c1d4f6d99bfa46e0c73241b219af290c165c6172bb7fbf126b"
+          },
+          "2025-EROLLGEN-U05-55-FinalRoll-Revision1-ENG-13-WI": {
+            "source_sha256": "db38efac9f722f7f4261f4e20a07006cf55b0e49e9fd93323d1649544607dad7",
+            "csv_sha256": "dc4938c2a29c080a186f2d05c7e7375db06b62b981c2ec0c26218352d739a91b"
+          },
+          "2025-EROLLGEN-U05-55-FinalRoll-Revision1-ENG-16-WI": {
+            "source_sha256": "e411338e779e733e9ec2b20bfb5ce8cc451481ed7b8eb3c2bdd8c55c7ce7f8de",
+            "csv_sha256": "93dd0b00be38c75eed487ec99108ac6bc5f63741b570788b3dda80922f2ec855"
+          },
+          "2025-EROLLGEN-U05-55-FinalRoll-Revision1-ENG-18-WI": {
+            "source_sha256": "b565920cfff41e3efa6d62457a3198c6752785f3ceb9ad826c56c9dcd70fa7b4",
+            "csv_sha256": "9163fa9037ef601f44aa6e5d47691891043b5dbe366da4801e58547f9edd4189"
+          },
+          "2025-EROLLGEN-U05-55-FinalRoll-Revision1-ENG-21-WI": {
+            "source_sha256": "87d61307f92bea0cda03f1a43298278062906af99f18439e8fb3470840b6945a",
+            "csv_sha256": "1e4c1e86d03a3ac35c268be1bbc783c010b99e71c82a3d669a83ae8dac44e5d0"
+          },
+          "2025-EROLLGEN-U05-55-FinalRoll-Revision1-ENG-23-WI": {
+            "source_sha256": "3a1b06e011a20f031eddda4b76364807430931d82d75a1b71c2750d282987c37",
+            "csv_sha256": "fabb7f337cc237cef8fea0af6ffbf8a6b9dbe3eb14d9c314386b71abab1c6ba2"
+          }
+        },
+        "fields": {
+          "name": {
+            "examples": 1585,
+            "primary_exact": 1408,
+            "alternate_exact": 1433,
+            "selected_exact": 1433,
+            "either_exact": 1434,
+            "selected_alternate": 1585,
+            "primary_space_insensitive": 1414,
+            "selected_space_insensitive": 1434
+          },
+          "relative_name": {
+            "examples": 1567,
+            "primary_exact": 1342,
+            "alternate_exact": 1496,
+            "selected_exact": 1496,
+            "either_exact": 1503,
+            "selected_alternate": 1567,
+            "primary_space_insensitive": 1445,
+            "selected_space_insensitive": 1507
+          },
+          "house_no": {
+            "examples": 1588,
+            "primary_exact": 1310,
+            "alternate_exact": 1344,
+            "selected_exact": 1344,
+            "either_exact": 1346,
+            "selected_alternate": 1588,
+            "primary_space_insensitive": 1547,
+            "selected_space_insensitive": 1579
+          },
+          "age": {
+            "examples": 1599,
+            "primary_exact": 1592,
+            "alternate_exact": 1592,
+            "selected_exact": 1592,
+            "either_exact": 1592,
+            "selected_alternate": 0,
+            "primary_space_insensitive": 1592,
+            "selected_space_insensitive": 1592
+          },
+          "gender": {
+            "examples": 1592,
+            "primary_exact": 1470,
+            "alternate_exact": 1046,
+            "selected_exact": 1470,
+            "either_exact": 1479,
+            "selected_alternate": 0,
+            "primary_space_insensitive": 1470,
+            "selected_space_insensitive": 1470
+          }
+        }
+      }
+    }
+  }
+}

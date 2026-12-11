@@ -1,0 +1,283 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "unroll layout records version 1",
+  "oneOf": [{"$ref": "#/$defs/page"}, {"$ref": "#/$defs/box"}, {"$ref": "#/$defs/section"}],
+  "$defs": {
+    "bbox": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": {"type": "number", "minimum": 0, "maximum": 1}
+    },
+    "size": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": {"type": "number", "exclusiveMinimum": 0}
+    },
+    "index": {"type": "integer", "minimum": 0},
+    "score": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
+    "number_name": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["number", "name"],
+      "properties": {
+        "number": {"$ref": "#/$defs/index"},
+        "name": {"type": "string", "minLength": 1}
+      }
+    },
+    "booth_line": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["bbox", "raw", "value", "visual_value", "visual_score", "status"],
+      "properties": {
+        "bbox": {"$ref": "#/$defs/bbox"},
+        "raw": {"type": ["string", "null"]},
+        "value": {"type": ["string", "null"]},
+        "visual_value": {"type": ["string", "null"]},
+        "visual_score": {"$ref": "#/$defs/score"},
+        "status": {"enum": ["read", "unreadable", "low_visual_score", "visual_review", "context_review"]},
+        "ctc_log_likelihood_delta": {"type": "number"},
+        "language_bonus": {"type": "number"}
+      }
+    },
+    "booth_field": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["role", "state", "bbox", "raw", "value", "lines", "status"],
+      "properties": {
+        "role": {"enum": ["polling_station_name", "polling_station_address"]},
+        "state": {"type": "string"},
+        "script": {"enum": ["Latn", "Deva"]},
+        "bbox": {"$ref": "#/$defs/bbox"},
+        "raw": {"type": ["string", "null"]},
+        "value": {"type": ["string", "null"]},
+        "lines": {"type": "array", "items": {"$ref": "#/$defs/booth_line"}},
+        "status": {"enum": ["read", "needs_review", "unreadable"]}
+      }
+    },
+    "booth_cover": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "fields"],
+      "properties": {
+        "status": {"enum": ["read", "needs_review", "region_missing"]},
+        "fields": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "polling_station_name": {"$ref": "#/$defs/booth_field"},
+            "polling_station_address": {"$ref": "#/$defs/booth_field"}
+          }
+        }
+      }
+    },
+    "assembly_reference": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status"],
+      "properties": {
+        "status": {
+          "enum": ["agreement", "visual_candidate", "ambiguous", "no_visual_reading", "no_match", "unsupported_by_visual_reader"]
+        },
+        "candidate": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["source_id", "number", "name"],
+          "properties": {
+            "source_id": {"type": "string"},
+            "number": {"$ref": "#/$defs/index"},
+            "name": {"type": "string", "minLength": 1}
+          }
+        },
+        "ctc_log_likelihood_delta": {"type": "number"}
+      }
+    },
+    "polling_reference": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status"],
+      "properties": {
+        "status": {"enum": ["lookup_only", "candidate", "ambiguous", "publication_unavailable", "header_unresolved", "no_match"]},
+        "lookup_records": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["source_ref", "part_no"],
+            "properties": {
+              "source_ref": {"type": "string"},
+              "part_no": {"type": "string"}
+            }
+          }
+        },
+        "candidates": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["source_ref", "part_no", "name", "alternate_name", "boundary_vintage", "year"],
+            "properties": {
+              "source_ref": {"type": "string"},
+              "part_no": {"type": "string"},
+              "name": {"type": "string", "minLength": 1},
+              "alternate_name": {"type": ["string", "null"]},
+              "boundary_vintage": {"type": ["string", "null"]},
+              "year": {"type": ["integer", "null"]}
+            }
+          }
+        }
+      }
+    },
+    "reading": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["raw", "value", "status", "regions", "reader", "visual_score", "lines"],
+      "properties": {
+        "raw": {"type": ["string", "null"]},
+        "value": {
+          "oneOf": [{"type": ["string", "integer", "null"]}, {"$ref": "#/$defs/number_name"}]
+        },
+        "status": {
+          "enum": ["read", "region_missing", "unreadable", "no_value", "format_review", "low_visual_score", "heading_fallback_review"]
+        },
+        "regions": {"type": "array", "items": {"$ref": "#/$defs/bbox"}},
+        "reader": {"type": ["string", "null"]},
+        "visual_score": {"$ref": "#/$defs/score"},
+        "lines": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["text", "visual_score"],
+            "properties": {
+              "text": {"type": "string"},
+              "visual_score": {"$ref": "#/$defs/score"},
+              "bbox": {"$ref": "#/$defs/bbox"}
+            }
+          }
+        },
+        "alternative": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["text", "reader", "visual_score"],
+          "properties": {
+            "text": {"type": "string"},
+            "reader": {"type": "string"},
+            "visual_score": {"$ref": "#/$defs/score"}
+          }
+        }
+      }
+    },
+    "literal": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["literal_id", "text", "bbox", "score", "method"],
+      "properties": {
+        "literal_id": {"type": "string", "minLength": 1},
+        "text": {"type": "string", "minLength": 1},
+        "bbox": {"$ref": "#/$defs/bbox"},
+        "score": {"type": "number", "minimum": 0, "maximum": 1},
+        "method": {"const": "image_template"},
+        "value_bbox": {"oneOf": [{"$ref": "#/$defs/bbox"}, {"type": "null"}]},
+        "value_regions": {"type": "array", "items": {"$ref": "#/$defs/bbox"}}
+      }
+    },
+    "page": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["schema_version", "source_sha256", "page_id", "page_index", "raster_size", "source_size", "source_unit", "rotation", "source_to_display", "profile", "profile_version", "page_type", "classification_anchor", "headers", "headings", "candidate_count", "unconfirmed_candidates", "box_count", "review_count"],
+      "properties": {
+        "schema_version": {"const": 1},
+        "source_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+        "page_id": {"type": "string", "minLength": 1},
+        "page_index": {"$ref": "#/$defs/index"},
+        "raster_size": {"$ref": "#/$defs/size"},
+        "source_size": {"$ref": "#/$defs/size"},
+        "source_unit": {"enum": ["pt", "px"]},
+        "rotation": {"enum": [0, 90, 180, 270]},
+        "source_to_display": {"type": "array", "minItems": 6, "maxItems": 6, "items": {"type": "number"}},
+        "profile": {"type": "string", "minLength": 1},
+        "profile_version": {"type": "integer", "minimum": 1},
+        "page_type": {"enum": ["cover", "cover_continuation", "map", "electors", "summary", "modifications", "section_directory", "unknown"]},
+        "classification_anchor": {"oneOf": [{"$ref": "#/$defs/literal"}, {"type": "null"}]},
+        "headers": {"type": "object", "additionalProperties": {"$ref": "#/$defs/literal"}},
+        "headings": {"type": "array", "items": {"$ref": "#/$defs/literal"}},
+        "candidate_count": {"$ref": "#/$defs/index"},
+        "unconfirmed_candidates": {"type": "array", "items": {"$ref": "#/$defs/bbox"}},
+        "box_count": {"$ref": "#/$defs/index"},
+        "review_count": {"$ref": "#/$defs/index"},
+        "polling_station": {"$ref": "#/$defs/booth_cover"},
+        "elector_parse": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["status", "assembly", "part"],
+          "properties": {
+            "status": {"enum": ["read", "needs_review", "out_of_scope"]},
+            "issues": {"type": "array", "items": {"type": "string"}},
+            "assembly": {"oneOf": [{"$ref": "#/$defs/reading"}, {"type": "null"}]},
+            "part": {"oneOf": [{"$ref": "#/$defs/reading"}, {"type": "null"}]},
+            "references": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "assembly": {"$ref": "#/$defs/assembly_reference"},
+                "polling_station": {"$ref": "#/$defs/polling_reference"}
+              }
+            }
+          }
+        }
+      }
+    },
+    "box": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["schema_version", "page_id", "box_id", "box_index", "row", "column", "bbox", "heading_index", "status", "labels", "regions", "photo_bbox", "unresolved_fields"],
+      "properties": {
+        "schema_version": {"const": 1},
+        "page_id": {"type": "string", "minLength": 1},
+        "box_id": {"type": "string", "minLength": 1},
+        "box_index": {"$ref": "#/$defs/index"},
+        "row": {"$ref": "#/$defs/index"},
+        "column": {"type": "integer", "minimum": 0, "maximum": 2},
+        "bbox": {"$ref": "#/$defs/bbox"},
+        "heading_index": {"oneOf": [{"$ref": "#/$defs/index"}, {"type": "null"}]},
+        "status": {"enum": ["located", "needs_review"]},
+        "labels": {"type": "object", "additionalProperties": {"$ref": "#/$defs/literal"}},
+        "regions": {"type": "object", "additionalProperties": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/bbox"}}},
+        "photo_bbox": {"oneOf": [{"$ref": "#/$defs/bbox"}, {"type": "null"}]},
+        "unresolved_fields": {"type": "array", "items": {"type": "string"}},
+        "section_id": {"type": ["string", "null"]},
+        "relation_type": {"enum": ["father", "husband", "mother", "other", null]},
+        "fields": {
+          "type": "object",
+          "required": ["serial_no", "epic", "name", "relative_name", "house_no", "age", "gender"],
+          "additionalProperties": {"$ref": "#/$defs/reading"},
+          "propertyNames": {
+            "enum": ["serial_no", "epic", "name", "relative_name", "house_no", "age", "gender", "extra_header_cell"]
+          }
+        },
+        "parse_issues": {"type": "array", "items": {"type": "string"}},
+        "parse_status": {"enum": ["read", "needs_review"]}
+      }
+    },
+    "section": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["schema_version", "page_id", "section_id", "heading_index", "kind", "section_no", "section_name", "heading", "reading"],
+      "properties": {
+        "schema_version": {"const": 1},
+        "page_id": {"type": "string", "minLength": 1},
+        "section_id": {"type": "string", "minLength": 1},
+        "heading_index": {"$ref": "#/$defs/index"},
+        "kind": {"enum": ["section", "additions"]},
+        "section_no": {"type": ["integer", "null"], "minimum": 0},
+        "section_name": {"type": ["string", "null"], "minLength": 1},
+        "heading": {"$ref": "#/$defs/literal"},
+        "reading": {"$ref": "#/$defs/reading"}
+      }
+    }
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "cover_profiles": {
+    "en": {
+      "script": "Latn",
+      "path": "covers/en/profile.json",
+      "visual_reader": "unroll_eng_cover_v1",
+      "literals_count": 24,
+      "editions_tested": [
+        "U05-2025-FIR (Delhi)",
+        "S13-2024-GEN-FIR (Maharashtra)"
+      ],
+      "status": "production"
+    },
+    "hi": {
+      "script": "Deva",
+      "path": "covers/hi/profile.json",
+      "visual_reader": "unroll_hin_cover_v1",
+      "literals_count": 18,
+      "editions_tested": [
+        "S04-2024-GEN-FIR (Bihar)"
+      ],
+      "status": "pilot",
+      "notes": "Add urban 'ward' prototype when an urban Hindi cover seed PDF is supplied."
+    },
+    "gu": {
+      "script": "Gujr",
+      "path": "covers/gu/profile.json",
+      "visual_reader": "unroll_guj_cover_v1",
+      "literals_count": 17,
+      "editions_tested": [
+        "S06-2024-GEN-FIR (Gujarat, 48,211 covers across 182 ACs)"
+      ],
+      "status": "production"
+    }
+  },
+  "full_roll_profiles": {
+    "eci_ge_2024_eng": {
+      "language": "en",
+      "script": "Latn",
+      "path": "eci_ge_2024_eng/profile.json",
+      "includes": [
+        "page_literals",
+        "heading_literals",
+        "cover_literals",
+        "box_literals",
+        "header_glyphs",
+        "word_ranker"
+      ],
+      "status": "production"
+    },
+    "eci_ge_2024_hin": {
+      "language": "hi",
+      "script": "Deva",
+      "path": "eci_ge_2024_hin/profile.json",
+      "includes": [
+        "page_literals",
+        "heading_literals",
+        "cover_literals",
+        "box_literals"
+      ],
+      "status": "verified_templates"
+    },
+    "eci_ge_2024_guj": {
+      "language": "gu",
+      "script": "Gujr",
+      "path": "eci_ge_2024_guj/profile.json",
+      "includes": [
+        "page_literals",
+        "heading_literals",
+        "cover_literals",
+        "box_literals"
+      ],
+      "status": "verified_templates"
+    }
+  },
+  "additional_indic_models": {
+    "ta": {
+      "name": "Tamil",
+      "script": "Taml",
+      "visual_reader": "unroll_tam_v1",
+      "profile_status": "onboarding_ready"
+    },
+    "ml": {
+      "name": "Malayalam",
+      "script": "Mlym",
+      "visual_reader": "unroll_mal_v1",
+      "profile_status": "onboarding_ready"
+    },
+    "te": {
+      "name": "Telugu",
+      "script": "Telu",
+      "visual_reader": "unroll_tel_v1",
+      "profile_status": "onboarding_ready"
+    },
+    "pa": {
+      "name": "Punjabi",
+      "script": "Guru",
+      "visual_reader": "unroll_pan_v1",
+      "profile_status": "onboarding_ready"
+    },
+    "bn": {
+      "name": "Bengali",
+      "script": "Beng",
+      "visual_reader": "unroll_ben_v1",
+      "profile_status": "onboarding_ready"
+    },
+    "or": {
+      "name": "Odia",
+      "script": "Orya",
+      "visual_reader": "unroll_ori_v1",
+      "profile_status": "onboarding_ready"
+    }
+  }
+}

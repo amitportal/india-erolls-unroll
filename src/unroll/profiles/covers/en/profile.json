@@ -1,0 +1,267 @@
+{
+  "version": 1,
+  "revision_x": 0.196875,
+  "geography_x": 0.69375,
+  "sources": [
+    {
+      "file": "2025-EROLLGEN-U05-4-FinalRoll-Revision1-ENG-1-WI.pdf",
+      "sha256": "f1e5024630195daa9768d7d7ab2bae94cd43135900a54d6ed6c7dccac19bfc1b"
+    },
+    {
+      "file": "2024-FC-EROLLGEN-S13-185-FinalRoll-Revision2-ENG-4-WI.pdf",
+      "sha256": "bba2b4f5fac31a1a456b980778f2a8c13b96fa8ee99bd9847d3e4eb8a304626f"
+    }
+  ],
+  "literals": {
+    "assembly": {
+      "text": "No. Name and Reservation Status of Assembly Constituency :",
+      "area": "assembly",
+      "bbox": [
+        24,
+        125,
+        459,
+        142
+      ]
+    },
+    "parliamentary": {
+      "text": "No. Name and Reservation Status of Parliamentary Constituency(ies) in which the Assembly Constituency is located :",
+      "area": "parliamentary",
+      "bbox": [
+        24,
+        159,
+        852,
+        176
+      ]
+    },
+    "part_number": {
+      "text": "Part No. :",
+      "area": "part_number",
+      "bbox": [
+        814,
+        125,
+        883,
+        138
+      ]
+    },
+    "revision_year": {
+      "text": "Year of Revision :",
+      "area": "revision",
+      "bbox": [
+        24,
+        258,
+        175,
+        274
+      ]
+    },
+    "qualifying_date": {
+      "text": "Qualifying Date :",
+      "area": "revision",
+      "bbox": [
+        24,
+        299,
+        175,
+        318
+      ]
+    },
+    "revision_type": {
+      "text": "Type of Revision :",
+      "area": "revision",
+      "bbox": [
+        24,
+        332,
+        175,
+        351
+      ]
+    },
+    "revision_date": {
+      "text": "Date of Publication :",
+      "area": "revision",
+      "bbox": [
+        24,
+        384,
+        175,
+        401
+      ]
+    },
+    "roll_identification": {
+      "text": "Roll Identification",
+      "area": "identification",
+      "bbox": [
+        606,
+        254,
+        736,
+        272
+      ]
+    },
+    "included_sections": {
+      "text": "No. and name of sections in the part",
+      "area": "sections",
+      "bbox": [
+        24,
+        472,
+        286,
+        491
+      ]
+    },
+    "main_town_village": {
+      "text": "Main Town or Village",
+      "area": "geography",
+      "bbox": [
+        410,
+        514,
+        531,
+        528
+      ]
+    },
+    "ward": {
+      "text": "Ward",
+      "area": "geography",
+      "bbox": [
+        410,
+        532,
+        443,
+        546
+      ]
+    },
+    "post_office": {
+      "text": "Post Office",
+      "area": "geography",
+      "bbox": [
+        410,
+        552,
+        476,
+        566
+      ]
+    },
+    "police_station": {
+      "text": "Police Station",
+      "area": "geography",
+      "bbox": [
+        410,
+        571,
+        491,
+        585
+      ]
+    },
+    "subdistrict": {
+      "text": "Tahsil",
+      "area": "geography",
+      "bbox": [
+        410,
+        591,
+        445,
+        605
+      ]
+    },
+    "district": {
+      "text": "District",
+      "area": "geography",
+      "bbox": [
+        410,
+        610,
+        451,
+        624
+      ]
+    },
+    "pin_code": {
+      "text": "Pin code",
+      "area": "geography",
+      "bbox": [
+        410,
+        629,
+        462,
+        643
+      ]
+    },
+    "polling_station_name": {
+      "text": "No. and Name of Polling Station :",
+      "area": "station",
+      "bbox": [
+        24,
+        810,
+        260,
+        829
+      ]
+    },
+    "polling_station_address": {
+      "text": "Address of Polling Station :",
+      "area": "station",
+      "bbox": [
+        24,
+        883,
+        216,
+        902
+      ]
+    },
+    "revision_year_mh": {
+      "text": "Year of Revision",
+      "area": "revision",
+      "bbox": [
+        24,
+        257,
+        175,
+        272
+      ],
+      "source": 1,
+      "role": "revision_year"
+    },
+    "qualifying_date_mh": {
+      "text": "Qualifying Date",
+      "area": "revision",
+      "bbox": [
+        24,
+        297,
+        175,
+        316
+      ],
+      "source": 1,
+      "role": "qualifying_date"
+    },
+    "revision_type_mh": {
+      "text": "Type of revision",
+      "area": "revision",
+      "bbox": [
+        24,
+        330,
+        175,
+        349
+      ],
+      "source": 1,
+      "role": "revision_type"
+    },
+    "revision_date_mh": {
+      "text": "Date of Updation",
+      "area": "revision",
+      "bbox": [
+        24,
+        364,
+        175,
+        383
+      ],
+      "source": 1,
+      "role": "revision_date"
+    },
+    "subdistrict_mh": {
+      "text": "Taluka",
+      "area": "geography",
+      "bbox": [
+        410,
+        531,
+        450,
+        545
+      ],
+      "source": 1,
+      "role": "subdistrict"
+    },
+    "publication_heading": {
+      "text": "ELECTORAL ROLL",
+      "area": "publication_heading",
+      "bbox": [
+        257,
+        67,
+        450,
+        88
+      ]
+    }
+  }
+}

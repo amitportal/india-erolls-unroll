@@ -1,0 +1,477 @@
+{
+  "repo": "amitportal/india-erolls-unroll",
+  "license": "AGPL-3.0-or-later",
+  "owner": "Amit Kumar",
+  "total_files": 52,
+  "total_bytes": 35000046,
+  "files": [
+    {
+      "path": "visual/unroll_eng_ctc_v1/arch.json",
+      "group": "electors",
+      "model": "unroll_eng_ctc_v1",
+      "bytes": 486,
+      "sha256": "9d488105c4d4786e8b9d9783c8316c1fad04925dc0d4cb6345bf17771f7b0627",
+      "description": "Role-conditioned multiline English CTC visual model (trained on frozen unroll_eng_base_v1 encoder)",
+      "provenance": "AGPL-3.0 (Amit Kumar)"
+    },
+    {
+      "path": "visual/unroll_eng_ctc_v1/charset.json",
+      "group": "electors",
+      "model": "unroll_eng_ctc_v1",
+      "bytes": 477,
+      "sha256": "d839097864c5d91a0f166097c4ea6f0c161c6b5ef4a917b556584f35fc94e382",
+      "description": "Role-conditioned multiline English CTC visual model (trained on frozen unroll_eng_base_v1 encoder)",
+      "provenance": "AGPL-3.0 (Amit Kumar)"
+    },
+    {
+      "path": "visual/unroll_eng_ctc_v1/crnn.onnx",
+      "group": "electors",
+      "model": "unroll_eng_ctc_v1",
+      "bytes": 1093392,
+      "sha256": "908eb43ecdcbb97577fbee7cb06c1bcf143306b5182061be7940fc261079fec6",
+      "description": "Role-conditioned multiline English CTC visual model (trained on frozen unroll_eng_base_v1 encoder)",
+      "provenance": "AGPL-3.0 (Amit Kumar)"
+    },
+    {
+      "path": "visual/unroll_eng_ctc_v1/model.json",
+      "group": "electors",
+      "model": "unroll_eng_ctc_v1",
+      "bytes": 781,
+      "sha256": "8b8af04b811642cf6c0e7a9295fe478022a85d4fe32ee0328da324d5e22cef71",
+      "description": "Role-conditioned multiline English CTC visual model (trained on frozen unroll_eng_base_v1 encoder)",
+      "provenance": "AGPL-3.0 (Amit Kumar)"
+    },
+    {
+      "path": "visual/unroll_eng_ctc_v1/roles.json",
+      "group": "electors",
+      "model": "unroll_eng_ctc_v1",
+      "bytes": 82,
+      "sha256": "c5560b11d86b9c0f50327205ca8b67538c9f24a5b435b3a49d0517911cb7d2a3",
+      "description": "Role-conditioned multiline English CTC visual model (trained on frozen unroll_eng_base_v1 encoder)",
+      "provenance": "AGPL-3.0 (Amit Kumar)"
+    },
+    {
+      "path": "visual/unroll_eng_base_v1/arch.json",
+      "group": "electors",
+      "model": "unroll_eng_base_v1",
+      "bytes": 486,
+      "sha256": "9d488105c4d4786e8b9d9783c8316c1fad04925dc0d4cb6345bf17771f7b0627",
+      "description": "Compact 0.85 MB English CRNN visual base model",
+      "provenance": "AGPL-3.0 (Amit Kumar)"
+    },
+    {
+      "path": "visual/unroll_eng_base_v1/charset.json",
+      "group": "electors",
+      "model": "unroll_eng_base_v1",
+      "bytes": 477,
+      "sha256": "d839097864c5d91a0f166097c4ea6f0c161c6b5ef4a917b556584f35fc94e382",
+      "description": "Compact 0.85 MB English CRNN visual base model",
+      "provenance": "AGPL-3.0 (Amit Kumar)"
+    },
+    {
+      "path": "visual/unroll_eng_base_v1/crnn.onnx",
+      "group": "electors",
+      "model": "unroll_eng_base_v1",
+      "bytes": 845473,
+      "sha256": "e4547fd794c6ea1550ec813de62c1e8f83c42e89da84df72c648a8783f94ff5a",
+      "description": "Compact 0.85 MB English CRNN visual base model",
+      "provenance": "AGPL-3.0 (Amit Kumar)"
+    },
+    {
+      "path": "visual/unroll_eng_cover_v1/arch.json",
+      "group": "covers",
+      "model": "unroll_eng_cover_v1",
+      "bytes": 408,
+      "sha256": "04087464b3e22b6c64c050d6922be655e59587aa709b45e7f47a2bde5a2e8df3",
+      "description": "Compact 4.0 MB English cover and alternate CRNN visual model",
+      "provenance": "AGPL-3.0 (Amit Kumar)"
+    },
+    {
+      "path": "visual/unroll_eng_cover_v1/charset.json",
+      "group": "covers",
+      "model": "unroll_eng_cover_v1",
+      "bytes": 477,
+      "sha256": "d839097864c5d91a0f166097c4ea6f0c161c6b5ef4a917b556584f35fc94e382",
+      "description": "Compact 4.0 MB English cover and alternate CRNN visual model",
+      "provenance": "AGPL-3.0 (Amit Kumar)"
+    },
+    {
+      "path": "visual/unroll_eng_cover_v1/crnn.onnx",
+      "group": "covers",
+      "model": "unroll_eng_cover_v1",
+      "bytes": 4159592,
+      "sha256": "cafbe7a9b7401e0cb5b9d48afc7c5d914797c4e47009048b9fc259b4f3ae824b",
+      "description": "Compact 4.0 MB English cover and alternate CRNN visual model",
+      "provenance": "AGPL-3.0 (Amit Kumar)"
+    },
+    {
+      "path": "visual/unroll_hin_cover_v1/charset.json",
+      "group": "covers",
+      "model": "unroll_hin_cover_v1",
+      "bytes": 713,
+      "sha256": "5c18829972f0a7f2599840d92cf8eb17f31575b68f69536e837b42e615e9040d",
+      "description": "Compact 4.0 MB Hindi/Devanagari CRNN visual model",
+      "provenance": "AGPL-3.0 (Amit Kumar)"
+    },
+    {
+      "path": "visual/unroll_hin_cover_v1/crnn.onnx",
+      "group": "covers",
+      "model": "unroll_hin_cover_v1",
+      "bytes": 4179124,
+      "sha256": "0023c4f0cca46226213352cc4c2815fdf7f414a23ecbbd0d94a4dc319ecca8bd",
+      "description": "Compact 4.0 MB Hindi/Devanagari CRNN visual model",
+      "provenance": "AGPL-3.0 (Amit Kumar)"
+    },
+    {
+      "path": "visual/unroll_guj_cover_v1/arch.json",
+      "group": "covers",
+      "model": "unroll_guj_cover_v1",
+      "bytes": 1115,
+      "sha256": "bde5a4b2bd68e2d3615455082b98b4f0e490efb8060cad1cc332494f43604cb9",
+      "description": "Compact 4.1 MB Gujarati CRNN visual model",
+      "provenance": "AGPL-3.0 (Amit Kumar)"
+    },
+    {
+      "path": "visual/unroll_guj_cover_v1/charset.json",
+      "group": "covers",
+      "model": "unroll_guj_cover_v1",
+      "bytes": 1114,
+      "sha256": "983a5acebc6b25952f460c3432396f3c57c2accbaec162419b489e3efdc66ca1",
+      "description": "Compact 4.1 MB Gujarati CRNN visual model",
+      "provenance": "AGPL-3.0 (Amit Kumar)"
+    },
+    {
+      "path": "visual/unroll_guj_cover_v1/crnn.onnx",
+      "group": "covers",
+      "model": "unroll_guj_cover_v1",
+      "bytes": 4253145,
+      "sha256": "3948858e4c017433cc12ff2bed35a6e32a48410a97a4a0a74961db74c084d700",
+      "description": "Compact 4.1 MB Gujarati CRNN visual model",
+      "provenance": "AGPL-3.0 (Amit Kumar)"
+    },
+    {
+      "path": "visual/unroll_tam_v1/arch.json",
+      "group": "indic_extra",
+      "model": "unroll_tam_v1",
+      "bytes": 992,
+      "sha256": "38cc6ff7849fa202b2989b6f9b1c17c81a260055ac2a84a49dc69bc358ed1139",
+      "description": "Compact 1.9 MB Tamil CRNN visual model",
+      "provenance": "AGPL-3.0 (Amit Kumar)"
+    },
+    {
+      "path": "visual/unroll_tam_v1/charset.json",
+      "group": "indic_extra",
+      "model": "unroll_tam_v1",
+      "bytes": 1313,
+      "sha256": "3134ed080eb58ddb2cc31f2b1c1037d41fd5d1ec52e3fd939c7bd1603e57bb44",
+      "description": "Compact 1.9 MB Tamil CRNN visual model",
+      "provenance": "AGPL-3.0 (Amit Kumar)"
+    },
+    {
+      "path": "visual/unroll_tam_v1/crnn.onnx",
+      "group": "indic_extra",
+      "model": "unroll_tam_v1",
+      "bytes": 1960071,
+      "sha256": "f97d25ecc8652dd3144d2ad494e6cf6350830f45a7bce50791614b530990a930",
+      "description": "Compact 1.9 MB Tamil CRNN visual model",
+      "provenance": "AGPL-3.0 (Amit Kumar)"
+    },
+    {
+      "path": "visual/unroll_mal_v1/arch.json",
+      "group": "indic_extra",
+      "model": "unroll_mal_v1",
+      "bytes": 1114,
+      "sha256": "a5cb8e4ed91b796411e18000779b8318739e81b3a180d62b2667807f40024bb7",
+      "description": "Compact 1.9 MB Malayalam CRNN visual model",
+      "provenance": "AGPL-3.0 (Amit Kumar)"
+    },
+    {
+      "path": "visual/unroll_mal_v1/charset.json",
+      "group": "indic_extra",
+      "model": "unroll_mal_v1",
+      "bytes": 1379,
+      "sha256": "229c5f25b1a32584e044234d02f80b7b32541dc4a53910b23c3b3dd651578260",
+      "description": "Compact 1.9 MB Malayalam CRNN visual model",
+      "provenance": "AGPL-3.0 (Amit Kumar)"
+    },
+    {
+      "path": "visual/unroll_mal_v1/crnn.onnx",
+      "group": "indic_extra",
+      "model": "unroll_mal_v1",
+      "bytes": 1967019,
+      "sha256": "3b5165793663336527d35036bd165e8898cf480b185233964cc4a81bbc47df1e",
+      "description": "Compact 1.9 MB Malayalam CRNN visual model",
+      "provenance": "AGPL-3.0 (Amit Kumar)"
+    },
+    {
+      "path": "visual/unroll_tel_v1/arch.json",
+      "group": "indic_extra",
+      "model": "unroll_tel_v1",
+      "bytes": 989,
+      "sha256": "ca53b73492b0831381f9f9d3d3aa7126d8dec0df799b47292275f84fdb468966",
+      "description": "Compact 1.9 MB Telugu CRNN visual model",
+      "provenance": "AGPL-3.0 (Amit Kumar)"
+    },
+    {
+      "path": "visual/unroll_tel_v1/charset.json",
+      "group": "indic_extra",
+      "model": "unroll_tel_v1",
+      "bytes": 719,
+      "sha256": "e80ddaffc774509d3e538ad12211638c889ed6bfe1ad1915beb183a4b1679083",
+      "description": "Compact 1.9 MB Telugu CRNN visual model",
+      "provenance": "AGPL-3.0 (Amit Kumar)"
+    },
+    {
+      "path": "visual/unroll_tel_v1/crnn.onnx",
+      "group": "indic_extra",
+      "model": "unroll_tel_v1",
+      "bytes": 1885954,
+      "sha256": "f93c831ac33c6358d21d1a7ba365a7c423828e439340aaeba263dc4dd9c74d1d",
+      "description": "Compact 1.9 MB Telugu CRNN visual model",
+      "provenance": "AGPL-3.0 (Amit Kumar)"
+    },
+    {
+      "path": "visual/unroll_pan_v1/arch.json",
+      "group": "indic_extra",
+      "model": "unroll_pan_v1",
+      "bytes": 1086,
+      "sha256": "e6c1be4f78ed78b08792abfe13a94fd5bd0f461a8baa934ef3b1a1b9a71ba3fb",
+      "description": "Compact 4.1 MB Punjabi/Gurmukhi CRNN visual model",
+      "provenance": "AGPL-3.0 (Amit Kumar)"
+    },
+    {
+      "path": "visual/unroll_pan_v1/charset.json",
+      "group": "indic_extra",
+      "model": "unroll_pan_v1",
+      "bytes": 1031,
+      "sha256": "10abd62eb2a2230eeb5950d7ce5edc1d4d764ee7f2ab17b30282b5f277919bcc",
+      "description": "Compact 4.1 MB Punjabi/Gurmukhi CRNN visual model",
+      "provenance": "AGPL-3.0 (Amit Kumar)"
+    },
+    {
+      "path": "visual/unroll_pan_v1/crnn.onnx",
+      "group": "indic_extra",
+      "model": "unroll_pan_v1",
+      "bytes": 4241837,
+      "sha256": "262c8a68fd5f9abe567def7f6714b349c8a660c77c0a181c07ed29deea14f79f",
+      "description": "Compact 4.1 MB Punjabi/Gurmukhi CRNN visual model",
+      "provenance": "AGPL-3.0 (Amit Kumar)"
+    },
+    {
+      "path": "visual/unroll_ben_v1/charset.json",
+      "group": "indic_extra",
+      "model": "unroll_ben_v1",
+      "bytes": 1114,
+      "sha256": "65fc08649910a35ad0c32396a97b65c8d4dd02035c338aa6d91f6151074cbfb5",
+      "description": "Compact 4.2 MB Bengali CRNN visual model",
+      "provenance": "AGPL-3.0 (Amit Kumar)"
+    },
+    {
+      "path": "visual/unroll_ben_v1/crnn.onnx",
+      "group": "indic_extra",
+      "model": "unroll_ben_v1",
+      "bytes": 4305365,
+      "sha256": "ffb19611293d08dfc808ec77ae1fc99aa8ae51d6b828b922d308d91269e0994d",
+      "description": "Compact 4.2 MB Bengali CRNN visual model",
+      "provenance": "AGPL-3.0 (Amit Kumar)"
+    },
+    {
+      "path": "visual/unroll_ori_v1/arch.json",
+      "group": "indic_extra",
+      "model": "unroll_ori_v1",
+      "bytes": 1300,
+      "sha256": "6a6b3afb4f11d1aa61d69d5fc028eecb1b13f637b25069e343010a51d89f9e46",
+      "description": "Compact 4.1 MB Odia CRNN visual model",
+      "provenance": "AGPL-3.0 (Amit Kumar)"
+    },
+    {
+      "path": "visual/unroll_ori_v1/charset.json",
+      "group": "indic_extra",
+      "model": "unroll_ori_v1",
+      "bytes": 1107,
+      "sha256": "f0d28efea18b92042b28b8da9924ffa1062b529b60401b8396a757c2f1ae09ae",
+      "description": "Compact 4.1 MB Odia CRNN visual model",
+      "provenance": "AGPL-3.0 (Amit Kumar)"
+    },
+    {
+      "path": "visual/unroll_ori_v1/crnn.onnx",
+      "group": "indic_extra",
+      "model": "unroll_ori_v1",
+      "bytes": 4252117,
+      "sha256": "78fa13ee261d17faf4888628225af673ec39f143916c6a953d5e52b641c93c6f",
+      "description": "Compact 4.1 MB Odia CRNN visual model",
+      "provenance": "AGPL-3.0 (Amit Kumar)"
+    },
+    {
+      "path": "booth_language/bihar-deva.json.gz",
+      "group": "booth_language",
+      "model": "bihar-deva.json",
+      "bytes": 76409,
+      "sha256": "9ce8394836e92a734bb202c2b66af973908aaa42d991b87f6b6923465c5ca2d6",
+      "description": "State-scoped open-vocabulary polling-station character 3-gram & token-transition prior",
+      "provenance": "AGPL-3.0 (Amit Kumar)"
+    },
+    {
+      "path": "booth_language/bihar.json.gz",
+      "group": "booth_language",
+      "model": "bihar.json",
+      "bytes": 38120,
+      "sha256": "36a7ce82720fdc3eb8d738b47e317cc2434417a8ab88b86855bc4eff836c79d8",
+      "description": "State-scoped open-vocabulary polling-station character 3-gram & token-transition prior",
+      "provenance": "AGPL-3.0 (Amit Kumar)"
+    },
+    {
+      "path": "booth_language/delhi-ceo-2024.json.gz",
+      "group": "booth_language",
+      "model": "delhi-ceo-2024.json",
+      "bytes": 9522,
+      "sha256": "b80f0047abb6df594017a45b7793f39033dd589d47451204fadea78eb3e8052c",
+      "description": "State-scoped open-vocabulary polling-station character 3-gram & token-transition prior",
+      "provenance": "AGPL-3.0 (Amit Kumar)"
+    },
+    {
+      "path": "booth_language/delhi.json.gz",
+      "group": "booth_language",
+      "model": "delhi.json",
+      "bytes": 8800,
+      "sha256": "eb44f99ff013952c4f0dd1ec8a98ebe42051a43bad179ab966b5a5059c56620b",
+      "description": "State-scoped open-vocabulary polling-station character 3-gram & token-transition prior",
+      "provenance": "AGPL-3.0 (Amit Kumar)"
+    },
+    {
+      "path": "booth_language/gujarat-with-2017.json.gz",
+      "group": "booth_language",
+      "model": "gujarat-with-2017.json",
+      "bytes": 29178,
+      "sha256": "8d748979983529c2eed84f0167112b5be3134cd72e640ec838aa70504996fd6d",
+      "description": "State-scoped open-vocabulary polling-station character 3-gram & token-transition prior",
+      "provenance": "AGPL-3.0 (Amit Kumar)"
+    },
+    {
+      "path": "booth_language/gujarat.json.gz",
+      "group": "booth_language",
+      "model": "gujarat.json",
+      "bytes": 27739,
+      "sha256": "589eed9df77b845a87e0f238f27a9fbfc94f48701452ef89589659084e0abaf1",
+      "description": "State-scoped open-vocabulary polling-station character 3-gram & token-transition prior",
+      "provenance": "AGPL-3.0 (Amit Kumar)"
+    },
+    {
+      "path": "booth_language/maharashtra.json.gz",
+      "group": "booth_language",
+      "model": "maharashtra.json",
+      "bytes": 47799,
+      "sha256": "05c3fb51e41695ef08a9cde719a8484ea213306ace46fa2d1d04441c4db4c792",
+      "description": "State-scoped open-vocabulary polling-station character 3-gram & token-transition prior",
+      "provenance": "AGPL-3.0 (Amit Kumar)"
+    },
+    {
+      "path": "booth_language/uttar-pradesh-deva-heldout.json.gz",
+      "group": "booth_language",
+      "model": "uttar-pradesh-deva-heldout.json",
+      "bytes": 102486,
+      "sha256": "aea873d6890900742b02c18fdfd3003e9f167ebe66d0d60fc6c75e7aba1a2275",
+      "description": "State-scoped open-vocabulary polling-station character 3-gram & token-transition prior",
+      "provenance": "AGPL-3.0 (Amit Kumar)"
+    },
+    {
+      "path": "booth_language/uttar-pradesh-deva.json.gz",
+      "group": "booth_language",
+      "model": "uttar-pradesh-deva.json",
+      "bytes": 102959,
+      "sha256": "0e270959d450eb3dbc725b6ce55281a6037e4621822aeeeb6c0c607eb75253ac",
+      "description": "State-scoped open-vocabulary polling-station character 3-gram & token-transition prior",
+      "provenance": "AGPL-3.0 (Amit Kumar)"
+    },
+    {
+      "path": "booth_language/uttar-pradesh-with-2017.json.gz",
+      "group": "booth_language",
+      "model": "uttar-pradesh-with-2017.json",
+      "bytes": 51891,
+      "sha256": "66e82a2e4c9096fe1a62a20ea5afb1666e276fed6809e1ffab4c341fc1929947",
+      "description": "State-scoped open-vocabulary polling-station character 3-gram & token-transition prior",
+      "provenance": "AGPL-3.0 (Amit Kumar)"
+    },
+    {
+      "path": "entity_ner/hi-ner-v1.json.gz",
+      "group": "entity_ner",
+      "model": "hi-ner-v1",
+      "bytes": 605164,
+      "sha256": "6a1c71835203565d808fd9cbe88abb9c1ba770282eb881a160675b833b15b968",
+      "description": "Compact BIO Viterbi named-entity tagger trained on 100k AI4Bharat Naamapadam sentences",
+      "provenance": "AGPL-3.0 (Amit Kumar; trained on AI4Bharat Naamapadam)"
+    },
+    {
+      "path": "entity_ner/hi-ner-v1.json.metrics.json",
+      "group": "entity_ner",
+      "model": "hi-ner-v1",
+      "bytes": 894,
+      "sha256": "9648a3d065f00b90a68966928d3dcbb19c34ca308e1e30a49c1f66594bc0ca34",
+      "description": "Compact BIO Viterbi named-entity tagger trained on 100k AI4Bharat Naamapadam sentences",
+      "provenance": "AGPL-3.0 (Amit Kumar; trained on AI4Bharat Naamapadam)"
+    },
+    {
+      "path": "entity_ner/gu-ner-v1.json.gz",
+      "group": "entity_ner",
+      "model": "gu-ner-v1",
+      "bytes": 616211,
+      "sha256": "9d1b44e78530f351a418564f59f2daa5194d1d3971f5e30b9714116501faf30f",
+      "description": "Compact BIO Viterbi named-entity tagger trained on 100k AI4Bharat Naamapadam sentences",
+      "provenance": "AGPL-3.0 (Amit Kumar; trained on AI4Bharat Naamapadam)"
+    },
+    {
+      "path": "entity_ner/gu-ner-v1.json.metrics.json",
+      "group": "entity_ner",
+      "model": "gu-ner-v1",
+      "bytes": 788,
+      "sha256": "64ae9689a2a6bb10001912e960d82a7109de500868e584d3f65e80bc3d841f3f",
+      "description": "Compact BIO Viterbi named-entity tagger trained on 100k AI4Bharat Naamapadam sentences",
+      "provenance": "AGPL-3.0 (Amit Kumar; trained on AI4Bharat Naamapadam)"
+    },
+    {
+      "path": "cover_assignment/joint_supervised.pt",
+      "group": "cover_assignment",
+      "model": "joint_supervised",
+      "bytes": 58535,
+      "sha256": "e60d7699b70f64b6ae4826a5bbc55e6cb624abcbb12b19c08e142a30e2c750f7",
+      "description": "17-role multi-head self-attention cover slot assignment model trained on 950 Gujarat layouts (with/without adversarial PageCritic)",
+      "provenance": "AGPL-3.0 (Amit Kumar)"
+    },
+    {
+      "path": "cover_assignment/joint_adversarial.pt",
+      "group": "cover_assignment",
+      "model": "joint_adversarial",
+      "bytes": 58554,
+      "sha256": "7fece2f3ab22d68c146eeeac7fb8294526c869b7932cd2aa1536848a0b7c173d",
+      "description": "17-role multi-head self-attention cover slot assignment model trained on 950 Gujarat layouts (with/without adversarial PageCritic)",
+      "provenance": "AGPL-3.0 (Amit Kumar)"
+    },
+    {
+      "path": "cover_assignment/development-metrics.json",
+      "group": "cover_assignment",
+      "model": "development-metrics",
+      "bytes": 1055,
+      "sha256": "1978c1dfbf99d5dde7a586f74b9f292d0b2dcab855a14a77e4d08417aeaac627",
+      "description": "17-role multi-head self-attention cover slot assignment model trained on 950 Gujarat layouts (with/without adversarial PageCritic)",
+      "provenance": "AGPL-3.0 (Amit Kumar)"
+    },
+    {
+      "path": "cover_assignment/test-metrics.json",
+      "group": "cover_assignment",
+      "model": "test-metrics",
+      "bytes": 1048,
+      "sha256": "636cd4fef904a7d6132e2079c8accef307464ce584d72ee6f9e914121ecac177",
+      "description": "17-role multi-head self-attention cover slot assignment model trained on 950 Gujarat layouts (with/without adversarial PageCritic)",
+      "provenance": "AGPL-3.0 (Amit Kumar)"
+    },
+    {
+      "path": "cover_assignment/challenge-metrics.json",
+      "group": "cover_assignment",
+      "model": "challenge-metrics",
+      "bytes": 1045,
+      "sha256": "df0f156fa05c2192fc64a38b00bfe5ede817566cdeb410e7346cade2476424e7",
+      "description": "17-role multi-head self-attention cover slot assignment model trained on 950 Gujarat layouts (with/without adversarial PageCritic)",
+      "provenance": "AGPL-3.0 (Amit Kumar)"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Unroll first-page result",
+  "type": "object",
+  "required": ["schema_version", "source", "source_sha256", "page_index", "status", "timings_ms"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "source": {"type": "string"},
+    "source_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "page_index": {"const": 0},
+    "status": {"enum": ["unsupported_layout", "located", "needs_review", "read"]},
+    "language": {"enum": ["en", "hi", "gu"]},
+    "script": {"enum": ["Latn", "Deva", "Gujr"]},
+    "profile_version": {"type": "integer", "minimum": 1},
+    "counts_status": {"enum": ["located", "not_on_page", "unresolved"]},
+    "regions": {"type": "object", "additionalProperties": {"$ref": "#/$defs/bbox"}},
+    "labels": {"type": "object"},
+    "rules": {
+      "type": "object",
+      "required": ["horizontal", "columns"],
+      "properties": {
+        "horizontal": {"type": "array", "items": {"$ref": "#/$defs/coordinate"}},
+        "columns": {"type": "object", "additionalProperties": {"$ref": "#/$defs/coordinate"}}
+      }
+    },
+    "fields": {
+      "type": "object",
+      "additionalProperties": {"oneOf": [{"$ref": "#/$defs/regions"}, {"$ref": "#/$defs/field"}]}
+    },
+    "unlocated_required_fields": {"type": "array", "items": {"type": "string"}},
+    "checks": {"type": "object", "additionalProperties": {"type": "boolean"}},
+    "visual_reader": {"type": "string"},
+    "timings_ms": {
+      "type": "object",
+      "required": ["layout"],
+      "additionalProperties": {"type": "number", "minimum": 0}
+    }
+  },
+  "$defs": {
+    "coordinate": {"type": "number", "minimum": 0, "maximum": 1},
+    "bbox": {"type": "array", "minItems": 4, "maxItems": 4, "items": {"$ref": "#/$defs/coordinate"}},
+    "regions": {"type": "array", "items": {"$ref": "#/$defs/bbox"}},
+    "field": {
+      "type": "object",
+      "required": ["regions", "lines", "raw", "value", "status"],
+      "properties": {
+        "regions": {"$ref": "#/$defs/regions"},
+        "lines": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["text", "score", "bbox"],
+            "properties": {
+              "text": {"type": "string"},
+              "score": {"type": "number", "minimum": 0, "maximum": 1},
+              "bbox": {"$ref": "#/$defs/bbox"},
+              "visual_candidate": {"type": "string"}
+            }
+          }
+        },
+        "raw": {"type": ["string", "null"]},
+        "value": {"type": ["string", "integer", "object", "null"]},
+        "status": {"enum": ["unreadable", "needs_review", "read"]},
+        "context_candidate": {"type": "object"},
+        "boundary_evidence": {
+          "type": "object",
+          "required": ["method", "bbox"],
+          "properties": {
+            "method": {"enum": ["printed_dash", "printed_colon"]},
+            "bbox": {"$ref": "#/$defs/bbox"},
+            "name_score": {"type": "number", "minimum": 0, "maximum": 1},
+            "text": {"type": "string"},
+            "score": {"type": "number", "minimum": 0, "maximum": 1}
+          },
+          "if": {"properties": {"method": {"const": "printed_dash"}}},
+          "then": {"required": ["name_score"]},
+          "else": {"required": ["text", "score"]}
+        },
+        "entities": {"type": "array", "items": {"type": "object"}}
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"status": {"enum": ["located", "needs_review", "read"]}}},
+      "then": {"required": ["language", "script", "profile_version", "rules", "counts_status", "regions", "labels", "fields"]}
+    },
+    {
+      "if": {"properties": {"status": {"enum": ["needs_review", "read"]}}},
+      "then": {"required": ["unlocated_required_fields", "checks", "visual_reader"]}
+    }
+  ]
+}

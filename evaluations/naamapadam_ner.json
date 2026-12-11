@@ -1,0 +1,75 @@
+{
+  "hi": {
+    "training": {
+      "dataset": "ai4bharat/naamapadam",
+      "language": "hi",
+      "sentences": 100000,
+      "sources": {
+        "naamapadam-hi-train-0.parquet": "bf6ee36029c291e0e868d84e6338c4a9c19eb2cb4f6000d74f584cb6557f2865",
+        "naamapadam-hi-train-1.parquet": "cd6d64cc48db5bf9817cb7a65ded59805295f9115fbd9051a46958c9a3af205d"
+      }
+    },
+    "test": {
+      "sentences": 867,
+      "sources": {
+        "naamapadam-hi-test-0.parquet": "ff5679ba5e589f2b8b02d00f493aa0f25dbee61ae8afd44918ff0e3ba0f15a2c"
+      },
+      "spans": {
+        "PER": {
+          "expected": 790,
+          "predicted": 726,
+          "correct": 594,
+          "f1": 0.7836
+        },
+        "LOC": {
+          "expected": 614,
+          "predicted": 577,
+          "correct": 405,
+          "f1": 0.6801
+        },
+        "ORG": {
+          "expected": 525,
+          "predicted": 613,
+          "correct": 310,
+          "f1": 0.5448
+        }
+      }
+    }
+  },
+  "gu": {
+    "training": {
+      "dataset": "ai4bharat/naamapadam",
+      "language": "gu",
+      "sentences": 100000,
+      "sources": {
+        "naamapadam-gu-train-0.parquet": "28dbf316e93e6095dd8f17cd0e95a3e55435db3969d75d78a23733c633420c9e"
+      }
+    },
+    "test": {
+      "sentences": 1076,
+      "sources": {
+        "naamapadam-gu-test-0.parquet": "d0c6655bb64e90009e578a1eb90423d70d30c2435a2ab5736b8c06d5b8fff9f3"
+      },
+      "spans": {
+        "PER": {
+          "expected": 676,
+          "predicted": 580,
+          "correct": 488,
+          "f1": 0.7771
+        },
+        "LOC": {
+          "expected": 647,
+          "predicted": 526,
+          "correct": 371,
+          "f1": 0.6326
+        },
+        "ORG": {
+          "expected": 419,
+          "predicted": 427,
+          "correct": 186,
+          "f1": 0.4397
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Unroll Cover Profile Specification",
+  "type": "object",
+  "required": ["version", "revision_x", "geography_x", "sources", "literals"],
+  "properties": {
+    "version": {"type": "integer", "minimum": 1},
+    "revision_x": {"type": "number", "minimum": 0, "maximum": 1},
+    "geography_x": {"type": "number", "minimum": 0, "maximum": 1},
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["file", "sha256"],
+        "properties": {
+          "file": {"type": "string", "minLength": 1},
+          "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}
+        }
+      }
+    },
+    "literals": {
+      "type": "object",
+      "minItems": 5,
+      "additionalProperties": {
+        "type": "object",
+        "required": ["text", "area", "bbox"],
+        "properties": {
+          "text": {"type": "string", "minLength": 1},
+          "area": {
+            "enum": [
+              "publication_heading", "assembly", "part_number", "parliamentary",
+              "revision", "identification", "sections", "geography", "station"
+            ]
+          },
+          "bbox": {
+            "type": "array",
+            "minItems": 4,
+            "maxItems": 4,
+            "items": {"type": "integer", "minimum": 0}
+          },
+          "source": {"type": "integer", "minimum": 0},
+          "role": {"type": "string"},
+          "threshold": {"type": "number", "minimum": 0, "maximum": 1}
+        }
+      }
+    }
+  }
+}

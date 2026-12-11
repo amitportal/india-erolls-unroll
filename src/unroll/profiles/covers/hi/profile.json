@@ -1,0 +1,193 @@
+{
+  "version": 1,
+  "revision_x": 0.196875,
+  "geography_x": 0.69375,
+  "sources": [
+    {
+      "file": "2024-FC-EROLLGEN-S04-49-FinalRoll-Revision2-HIN-1-WI-1.pdf",
+      "sha256": "771d529d6ef9f26ed8bbf9f5fb6cbb3f5eb8ec66f17ef221bbac278b673f2960"
+    }
+  ],
+  "literals": {
+    "assembly": {
+      "text": "विधानसभा क्षेत्र की संख्या, नाम और आरक्षण की स्थिति :",
+      "area": "assembly",
+      "bbox": [
+        23,
+        120,
+        333,
+        140
+      ]
+    },
+    "parliamentary": {
+      "text": "लोकसभा निर्वाचन क्षेत्र की संख्या, नाम और आरक्षण स्थिति जिसमें विधानसभा क्षेत्र है :",
+      "area": "parliamentary",
+      "bbox": [
+        23,
+        155,
+        490,
+        173
+      ]
+    },
+    "part_number": {
+      "text": "भाग संख्या : :",
+      "area": "part_number",
+      "bbox": [
+        809,
+        121,
+        888,
+        138
+      ]
+    },
+    "revision_year": {
+      "text": "पुनरीक्षण का वर्ष :",
+      "area": "revision",
+      "bbox": [
+        24,
+        235,
+        175,
+        256
+      ]
+    },
+    "qualifying_date": {
+      "text": "अर्हता की तिथि:",
+      "area": "revision",
+      "bbox": [
+        24,
+        276,
+        175,
+        295
+      ]
+    },
+    "revision_type": {
+      "text": "पुनरीक्षण का प्रकार :",
+      "area": "revision",
+      "bbox": [
+        24,
+        309,
+        175,
+        330
+      ]
+    },
+    "revision_date": {
+      "text": "प्रकाशन की तिथि :",
+      "area": "revision",
+      "bbox": [
+        24,
+        342,
+        175,
+        360
+      ]
+    },
+    "roll_identification": {
+      "text": "निर्वाचक नामावली की पहचान :",
+      "area": "identification",
+      "bbox": [
+        583,
+        232,
+        758,
+        251
+      ]
+    },
+    "included_sections": {
+      "text": "भाग में आने वाले प्रभागों की संख्या एवं नाम:",
+      "area": "sections",
+      "bbox": [
+        24,
+        430,
+        263,
+        450
+      ]
+    },
+    "main_town_village": {
+      "text": "मुख्य शहर/गाँव",
+      "area": "geography",
+      "bbox": [
+        410,
+        473,
+        485,
+        491
+      ]
+    },
+    "post_office": {
+      "text": "डाकघर",
+      "area": "geography",
+      "bbox": [
+        410,
+        494,
+        447,
+        508
+      ]
+    },
+    "police_station": {
+      "text": "पुलिस स्टेशन",
+      "area": "geography",
+      "bbox": [
+        410,
+        510,
+        473,
+        531
+      ]
+    },
+    "subdistrict": {
+      "text": "तहसील",
+      "area": "geography",
+      "bbox": [
+        410,
+        531,
+        450,
+        548
+      ]
+    },
+    "district": {
+      "text": "जिला",
+      "area": "geography",
+      "bbox": [
+        410,
+        550,
+        439,
+        566
+      ]
+    },
+    "pin_code": {
+      "text": "पिन कोड",
+      "area": "geography",
+      "bbox": [
+        410,
+        569,
+        455,
+        585
+      ]
+    },
+    "polling_station_name": {
+      "text": "मतदान केंद्र की संख्या व नाम :",
+      "area": "station",
+      "bbox": [
+        23,
+        749,
+        189,
+        768
+      ]
+    },
+    "polling_station_address": {
+      "text": "मतदान केंद्र का पता :",
+      "area": "station",
+      "bbox": [
+        23,
+        822,
+        141,
+        841
+      ]
+    },
+    "publication_heading": {
+      "text": "निर्वाचक नामावली",
+      "area": "publication_heading",
+      "bbox": [
+        323,
+        62,
+        485,
+        86
+      ]
+    }
+  }
+}

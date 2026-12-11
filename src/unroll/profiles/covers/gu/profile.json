@@ -1,0 +1,183 @@
+{
+  "version": 1,
+  "revision_x": 0.196875,
+  "geography_x": 0.69375,
+  "sources": [
+    {
+      "file": "2024-FC-EROLLGEN-S06-11-FinalRoll-Revision2-GUJ-3-WI.pdf",
+      "sha256": "2d0539fa595d507c73bf519173eab077efb362b09720651646a0317571b64854"
+    }
+  ],
+  "literals": {
+    "assembly": {
+      "text": "વિધાનસભા મત વિભાગનો નંબર, નામ અને અનામત સ્થિતિ :",
+      "area": "assembly",
+      "bbox": [
+        24,
+        119,
+        338,
+        138
+      ]
+    },
+    "parliamentary": {
+      "text": "વિધાનસભા મત વિભાગ જેમાં સમાવિષ્ટ હોય તે સંસદીય મત વિભાગનો નંબર, નામ અને અનામત સ્થિતિ :",
+      "area": "parliamentary",
+      "bbox": [
+        24,
+        154,
+        559,
+        174
+      ]
+    },
+    "part_number": {
+      "text": "ભાગ નંબર :",
+      "area": "part_number",
+      "bbox": [
+        813,
+        120,
+        881,
+        137
+      ]
+    },
+    "revision_year": {
+      "text": "સુધારણાનું વર્ષ",
+      "area": "revision",
+      "bbox": [
+        24,
+        234,
+        175,
+        256
+      ]
+    },
+    "qualifying_date": {
+      "text": "લાયકાતની તારીખ",
+      "area": "revision",
+      "bbox": [
+        24,
+        275,
+        175,
+        292
+      ]
+    },
+    "revision_type": {
+      "text": "સુધારણાનો પ્રકાર",
+      "area": "revision",
+      "bbox": [
+        24,
+        308,
+        175,
+        330
+      ]
+    },
+    "revision_date": {
+      "text": "પ્રસિદ્ધિની તારીખ",
+      "area": "revision",
+      "bbox": [
+        24,
+        341,
+        175,
+        360
+      ]
+    },
+    "roll_identification": {
+      "text": "મતદારયાદીની ઓળખ",
+      "area": "identification",
+      "bbox": [
+        613,
+        231,
+        732,
+        249
+      ]
+    },
+    "included_sections": {
+      "text": "ભાગમાં સમાવેલ વિભાગનો નંબર અને નામ",
+      "area": "sections",
+      "bbox": [
+        24,
+        428,
+        236,
+        447
+      ]
+    },
+    "main_town_village": {
+      "text": "મુખ્ય શહેર/ગામ",
+      "area": "geography",
+      "bbox": [
+        411,
+        471,
+        500,
+        490
+      ]
+    },
+    "police_station": {
+      "text": "પોલીસ સ્ટેશન",
+      "area": "geography",
+      "bbox": [
+        411,
+        491,
+        500,
+        508
+      ]
+    },
+    "subdistrict": {
+      "text": "તાલુકો",
+      "area": "geography",
+      "bbox": [
+        411,
+        509,
+        450,
+        528
+      ]
+    },
+    "district": {
+      "text": "જિલ્લો",
+      "area": "geography",
+      "bbox": [
+        411,
+        528,
+        450,
+        546
+      ]
+    },
+    "pin_code": {
+      "text": "પિન કોડ",
+      "area": "geography",
+      "bbox": [
+        411,
+        547,
+        459,
+        565
+      ]
+    },
+    "polling_station_name": {
+      "text": "મતદાન મથકનો નંબર અને નામ :",
+      "area": "station",
+      "bbox": [
+        24,
+        727,
+        192,
+        745
+      ]
+    },
+    "polling_station_address": {
+      "text": "મતદાન મથકનું સ્થળ તથા સરનામું :",
+      "area": "station",
+      "bbox": [
+        24,
+        801,
+        206,
+        822
+      ]
+    },
+    "publication_heading": {
+      "text": "મતદારયાદી",
+      "area": "publication_heading",
+      "bbox": [
+        348,
+        60,
+        445,
+        85
+      ]
+    }
+  }
+}

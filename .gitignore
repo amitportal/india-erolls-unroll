@@ -1,0 +1,29 @@
+# Strictly local author drafts, LaTeX paper staging, & secrets — NEVER commit!
+paper-author-staging/
+private_drafts/
+.env
+.env.*
+.local/
+
+# Quarantine & local agent guard directories
+.agents/
+.quarantine/
+.legacy/
+
+# Downloaded binary model weights & raw electoral roll PDFs / tarballs
+models/weights/
+*.pdf
+!paper/amit-kumar-indian-eroll-uncover-elastic-lattice-ner.pdf
+*.tar
+*.tar.gz
+
+# Python, build & test caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+.DS_Store

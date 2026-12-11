@@ -1,0 +1,70 @@
+{
+  "publication": "S06-2024-GEN-FIR",
+  "assemblies": 182,
+  "expected_main_parts": 50677,
+  "pdf_status": {
+    "archived": 48029,
+    "missing": 2648
+  },
+  "alternate_pdf_versions": 182,
+  "total_cached_covers": 48211,
+  "initial_run": {
+    "layout_located": 48195,
+    "unsupported_layout": 16,
+    "layout_recall_pct": 99.9668,
+    "printed_numbers_agree": 48195,
+    "counts_located": 48193,
+    "counts_not_on_page": 2,
+    "elector_total_exact_match": 48133,
+    "elector_total_exact_pct": 99.8755,
+    "layout_ms_median": 20.08,
+    "layout_ms_p95": 23.8,
+    "read_ms_median": 394.03,
+    "read_ms_p95": 538.44,
+    "boundary_rescues": {
+      "polling_station_name_printed_dash": 735,
+      "pin_code_printed_colon": 301,
+      "assembly_printed_dash": 295
+    },
+    "per_field_parsed_of_48195": {
+      "assembly": 48195,
+      "parliamentary": 48195,
+      "part_number": 48195,
+      "polling_station_name": 47821,
+      "polling_station_address": 48195,
+      "included_sections": 48195,
+      "main_town_village": 48095,
+      "police_station": 48116,
+      "subdistrict": 48097,
+      "district": 48097,
+      "pin_code": 48075,
+      "qualifying_date": 48159,
+      "revision_date": 47141,
+      "revision_type": 48195,
+      "revision_year": 48195,
+      "station_type": 48195,
+      "auxiliary_station_count": 48195
+    }
+  },
+  "post_elastic_fixes": {
+    "layout_located": 48211,
+    "layout_recall_pct": 100.0,
+    "eleven_rule_recovered": "16/16",
+    "shifted_geography_all5_recovered": "98/98"
+  },
+  "finalisation_booths_csv": {
+    "total_rows": 50677,
+    "name_status": {
+      "roll_ocr": 47461,
+      "sequence_proposal": 513,
+      "unresolved": 2702,
+      "competing_proposals": 1
+    },
+    "valid_6digit_pins": 47727,
+    "valid_gujarat_36_39_pins": 47580,
+    "locality_proxy_rows": 8313,
+    "dataverse_doi": "doi:10.7910/DVN/DPZ0QA",
+    "dataverse_publication_status": "published",
+    "huggingface_dataset": "https://huggingface.co/datasets/amitportal/india-erolls-gujarat-2024-covers"
+  }
+}

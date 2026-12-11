@@ -1,0 +1,39 @@
+{
+  "id": "eci_ge_2024_eng",
+  "version": 2,
+  "language": "en",
+  "script": "Latn",
+  "reference": {
+    "file": "2024-FC-EROLLGEN-S13-185-FinalRoll-Revision2-ENG-4-WI.pdf",
+    "sha256": "bba2b4f5fac31a1a456b980778f2a8c13b96fa8ee99bd9847d3e4eb8a304626f",
+    "raster_width": 960
+  },
+  "page_literals": {
+    "assembly": {"text": "Assembly Constituency No and Name :", "source_page": 4, "source_bbox": [24, 9, 269, 25], "window": [0, 0, 0.54, 0.035]},
+    "part": {"text": "Part No. :", "source_page": 4, "source_bbox": [859, 9, 918, 22], "window": [0.77, 0, 1, 0.035]},
+    "cover": {"text": "ELECTORAL ROLL", "source_page": 1, "source_bbox": [261, 66, 450, 86], "window": [0.08, 0.015, 0.9, 0.13]},
+    "cover_continuation": {"text": "Starting / Ending", "source_page": 2, "source_bbox": [45, 56, 206, 75], "window": [0, 0.026, 0.4, 0.10]},
+    "map": {"text": "Google Map View", "source_page": 3, "source_bbox": [641, 56, 781, 76], "window": [0.4, 0.025, 1, 0.12]},
+    "summary": {"text": "SUMMARY OF ELECTORS", "source_page": 58, "source_bbox": [23, 57, 215, 74], "window": [0, 0.025, 0.55, 0.13]},
+    "modifications": {"text": "NUMBER OF MODIFICATIONS", "source_page": 59, "source_bbox": [49, 63, 281, 78], "window": [0, 0.025, 0.6, 0.13]},
+    "section_directory": {"text": "No. and name of sections in the part", "source_page": 60, "source_bbox": [23, 59, 368, 82], "window": [0, 0.025, 0.7, 0.13]}
+  },
+  "heading_literals": {
+    "section": {"text": "Section No and Name :", "source_page": 4, "source_bbox": [25, 25, 170, 40]},
+    "additions": {"text": "List of Additions", "source_page": 56, "source_bbox": [25, 25, 129, 39]}
+  },
+  "cover_literals": {
+    "station_name_label": {"text": "No. and Name of Polling Station :", "source_page": 1, "source_bbox": [24, 1126, 259, 1142], "window": [0, 0.46, 0.34, 0.98]},
+    "station_address_label": {"text": "Address of Polling Station :", "source_page": 1, "source_bbox": [24, 1199, 214, 1215], "window": [0, 0.46, 0.34, 0.98]}
+  },
+  "box_literals": {
+    "name": {"text": "Name :", "source_page": 4, "source_bbox": [29, 71, 66, 82], "window": [0, 0.095, 0.17, 0.42]},
+    "father": {"text": "Father's Name:", "source_page": 4, "source_bbox": [29, 83, 104, 96], "window": [0, 0.17, 0.34, 0.68]},
+    "husband": {"text": "Husband's Name:", "source_page": 5, "source_bbox": [336, 83, 424, 96], "window": [0, 0.17, 0.37, 0.68]},
+    "mother": {"text": "Mothers Name:", "source_file": "2025-EROLLGEN-U05-4-FinalRoll-Revision1-ENG-1-WI.pdf", "source_sha256": "f1e5024630195daa9768d7d7ab2bae94cd43135900a54d6ed6c7dccac19bfc1b", "source_page": 5, "source_bbox": [29, 981, 105, 993], "window": [0, 0.17, 0.34, 0.68]},
+    "other": {"text": "Others:", "source_file": "2025-EROLLGEN-U05-4-FinalRoll-Revision1-ENG-1-WI.pdf", "source_sha256": "f1e5024630195daa9768d7d7ab2bae94cd43135900a54d6ed6c7dccac19bfc1b", "source_page": 3, "source_bbox": [335, 213, 373, 225], "window": [0, 0.17, 0.16, 0.68]},
+    "house": {"text": "House Number :", "source_page": 4, "source_bbox": [29, 97, 109, 108], "window": [0, 0.23, 0.36, 0.74]},
+    "age": {"text": "Age :", "source_page": 4, "source_bbox": [29, 110, 57, 123], "window": [0, 0.33, 0.14, 0.85]},
+    "gender": {"text": "Gender :", "source_page": 4, "source_bbox": [71, 110, 115, 121], "window": [0.09, 0.33, 0.48, 0.85]}
+  }
+}
