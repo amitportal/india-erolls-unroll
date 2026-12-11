@@ -13,7 +13,6 @@ private_drafts/
 # Downloaded binary model weights & raw electoral roll PDFs / tarballs
 models/weights/
 *.pdf
-!paper/amit-kumar-indian-eroll-uncover-elastic-lattice-ner.pdf
 *.tar
 *.tar.gz
 

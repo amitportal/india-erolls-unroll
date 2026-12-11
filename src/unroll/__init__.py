@@ -1,10 +1,7 @@
 """unroll — Native-structure elastic lattice parser for Indian ECI Electoral Rolls."""
 
+from importlib import import_module
 from pathlib import Path
-
-from .cover import CoverReader, check_identity, cover_grid, locate_cover
-from .document import open_pages
-from .model_hub import DEFAULT_HF_REPO, download_group, resolve_pack_file, resolve_visual_model
 
 __version__ = "0.2.0"
 __all__ = [
@@ -20,6 +17,28 @@ __all__ = [
     "resolve_pack_file",
     "resolve_visual_model",
 ]
+
+_LAZY_EXPORTS = {
+    "CoverReader": (".cover", "CoverReader"),
+    "check_identity": (".cover", "check_identity"),
+    "cover_grid": (".cover", "cover_grid"),
+    "locate_cover": (".cover", "locate_cover"),
+    "open_pages": (".document", "open_pages"),
+    "DEFAULT_HF_REPO": (".model_hub", "DEFAULT_HF_REPO"),
+    "download_group": (".model_hub", "download_group"),
+    "resolve_pack_file": (".model_hub", "resolve_pack_file"),
+    "resolve_visual_model": (".model_hub", "resolve_visual_model"),
+}
+
+
+def __getattr__(name):
+    target = _LAZY_EXPORTS.get(name)
+    if target is None:
+        raise AttributeError(f"module {__name__!r} has no attribute {name!r}")
+    module_name, attr_name = target
+    value = getattr(import_module(module_name, __name__), attr_name)
+    globals()[name] = value
+    return value
 
 
 def parse_cover(
@@ -46,6 +65,9 @@ def parse_cover(
     Returns:
         Schema-compliant cover result dict (`schemas/cover.schema.json`).
     """
+    from .cover import CoverReader, check_identity
+    from .document import open_pages
+
     source_path = Path(path)
     reader = CoverReader(
         language,

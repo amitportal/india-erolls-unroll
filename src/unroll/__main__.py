@@ -12,10 +12,7 @@ import sqlite3
 import sys
 from tempfile import TemporaryDirectory
 
-import cv2
-
-from .document import IMAGE_SUFFIXES, open_pages
-from .layout import detect_layout, locate_station_fields
+from . import __version__
 
 ECI_FILENAME = re.compile(
     r"(\d{4})-[A-Z-]+-([SU]\d{2})-(\d+)-[^-]+-Revision\d+-([A-Z]+)-(\d+)-WI\.pdf$",
@@ -25,6 +22,8 @@ ECI_FILENAME = re.compile(
 
 def _expand_inputs(paths):
     """Expand files and directories into an ordered list of PDFs and images."""
+    from .document import IMAGE_SUFFIXES
+
     supported = {".pdf", *IMAGE_SUFFIXES}
     expanded = []
     for path in paths:
@@ -101,6 +100,9 @@ def _flatten_cover_row(record):
 
 
 def _write_records(inputs, destination, elector_parser=None):
+    from .document import open_pages
+    from .layout import detect_layout
+
     if destination.exists() and (not destination.is_dir() or any(destination.iterdir())):
         raise ValueError(f"Output must be a new or empty directory: {destination}")
     destination.parent.mkdir(parents=True, exist_ok=True)
@@ -173,6 +175,7 @@ def main(argv=None):
         return
 
     parser = argparse.ArgumentParser(prog="unroll", description="Indian ECI Electoral Roll Parser")
+    parser.add_argument("--version", action="version", version=f"unroll {__version__}")
     subcommands = parser.add_subparsers(dest="command", required=True)
     subcommands.add_parser("download-models", help="download ONNX/language/NER models from HuggingFace")
     subcommands.add_parser("download-sources", help="download public training datasets (Naamapadam, Aksharantar, GeoNames)")
@@ -219,10 +222,13 @@ def main(argv=None):
                        help="normalized field bounds on the displayed page")
 
     arguments = parser.parse_args(args_list)
+    import cv2
+
     cv2.setNumThreads(1)
     try:
         if arguments.command == "cover":
             from .cover import CoverReader, check_identity
+            from .document import open_pages
 
             if arguments.layout_only and (arguments.booth_model or arguments.entity_model):
                 parser.error("Context models require value reading")
@@ -290,6 +296,8 @@ def main(argv=None):
 
         if arguments.command == "read-booth":
             from .booth_reader import BoothReader, read_image
+            from .document import open_pages
+            from .layout import locate_station_fields
 
             is_pdf = arguments.input.suffix.casefold() == ".pdf"
             if arguments.role == "both" and (not is_pdf or arguments.bbox):

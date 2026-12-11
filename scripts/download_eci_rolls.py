@@ -8,7 +8,14 @@ Usage examples:
     python scripts/download_eci_rolls.py restore-dataverse --doi doi:10.7910/DVN/R8MRHB --out ./ac001 --extract-tar
 """
 
-from unroll.download import main
+from pathlib import Path
+import sys
+
+try:
+    from unroll.download import main
+except ModuleNotFoundError:
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
+    from unroll.download import main
 
 if __name__ == "__main__":
     main()

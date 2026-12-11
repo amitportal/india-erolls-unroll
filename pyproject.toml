@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=68.0", "wheel"]
+requires = ["setuptools>=77.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -7,7 +7,8 @@ name = "india-erolls-unroll"
 version = "0.2.0"
 description = "Native-structure elastic lattice parser, role-conditioned CTC models, and open benchmarks for Indian ECI Electoral Rolls"
 readme = "README.md"
-license = {text = "AGPL-3.0-or-later"}
+license = "AGPL-3.0-or-later"
+license-files = ["LICENSE"]
 authors = [
     {name = "Amit Kumar"}
 ]
@@ -25,16 +26,16 @@ keywords = [
 classifiers = [
     "Development Status :: 4 - Beta",
     "Intended Audience :: Science/Research",
-    "License :: OSI Approved :: GNU Affero General Public License v3 or later (AGPLv3+)",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
     "Topic :: Scientific/Engineering :: Artificial Intelligence",
     "Topic :: Scientific/Engineering :: Image Recognition",
 ]
 dependencies = [
     "cryptography>=42.0",
-    "huggingface-hub>=0.25",
     "numpy>=1.26",
     "onnxruntime>=1.18",
     "opencv-python-headless>=4.9,<5",

@@ -26,6 +26,35 @@ from . import eci_api as eci
 
 DATAVERSE_SERVER = "https://dataverse.harvard.edu"
 
+STATE_DEFAULT_LANG = {
+    "S01": "TEL",
+    "S03": "ASM",
+    "S04": "HIN",
+    "S06": "GUJ",
+    "S07": "HIN",
+    "S08": "HIN",
+    "S10": "KAN",
+    "S11": "MAL",
+    "S12": "HIN",
+    "S13": "MAR",
+    "S18": "ORI",
+    "S19": "PAN",
+    "S20": "HIN",
+    "S22": "TAM",
+    "S24": "HIN",
+    "S25": "BEN",
+    "S26": "HIN",
+    "S27": "HIN",
+    "S28": "HIN",
+    "S29": "TEL",
+    "U05": "HIN",
+}
+
+
+def default_lang_for_state(state):
+    """Return the typical ECI roll language code for a state code."""
+    return STATE_DEFAULT_LANG.get(str(state).upper(), "ENG")
+
 
 def parse_part_spec(spec):
     """Parse a comma/range part specification such as '1-5,8,10-12' into sorted ints."""
@@ -94,7 +123,19 @@ def cmd_direct(args):
 
 def cmd_interactive(args, input_fn=input):
     """Download CAPTCHA-gated historical rolls with explicit human CAPTCHA entry."""
-    parts = parse_part_spec(args.parts)
+    default_pub = f"{args.state}-2024-GEN-FIR"
+    publication = args.publication
+    if not publication:
+        entered = input_fn(f"Enter ECI publication ID [{default_pub}]: ").strip()
+        publication = entered or default_pub
+
+    parts_spec = args.parts
+    if not parts_spec:
+        entered = input_fn("Enter part numbers/ranges (e.g. 1-5) [1]: ").strip()
+        parts_spec = entered or "1"
+
+    parts = parse_part_spec(parts_spec)
+    lang = args.lang or default_lang_for_state(args.state)
     args.out.mkdir(parents=True, exist_ok=True)
     with _session() as session:
         challenge = session.get(eci.captcha_url(), headers={"appName": "VSP"}, timeout=30)
@@ -102,15 +143,19 @@ def cmd_interactive(args, input_fn=input):
         cid, jpg_bytes = eci.captcha_decode(challenge.json()["data"])
         captcha_path = args.out / f"eci_captcha_{cid[:8]}.jpg"
         captcha_path.write_bytes(jpg_bytes)
-        answer = input_fn(f"Open {captcha_path} and enter the CAPTCHA text shown: ").strip()
+        answer = input_fn(f"Open {captcha_path.resolve()} and enter the CAPTCHA text shown: ").strip()
         if not answer:
             raise ValueError("Empty CAPTCHA input; aborting.")
         url, body = eci.roll_generate_request(
-            args.publication, args.state, args.ac, args.district, parts, answer, cid, lang=args.lang
+            publication, args.state, args.ac, args.district, parts, answer, cid, lang=lang
         )
         gen = session.post(url, json=body, timeout=120)
         gen.raise_for_status()
-        file_ids = gen.json().get("payload") or []
+        gen_payload = gen.json()
+        file_ids = gen_payload.get("payload") or []
+        if not file_ids:
+            detail = gen_payload.get("message") or gen_payload.get("statusDesc") or "no files returned"
+            raise RuntimeError(f"ECI generate request returned no files ({detail}). Check CAPTCHA, publication, or district.")
         saved = []
         for fid in file_ids:
             resp = session.get(eci.file_url(fid), headers={"CurrentRole": "citizen"}, timeout=(15, 90))
@@ -126,7 +171,7 @@ def cmd_interactive(args, input_fn=input):
             saved.append({"file": dest.name, "bytes": len(raw_pdf), "sha256": sha256(raw_pdf).hexdigest()})
             if args.delay > 0:
                 time.sleep(args.delay)
-    print(json.dumps({"publication": args.publication, "saved": saved}, indent=2))
+    print(json.dumps({"publication": publication, "lang": lang, "out": str(args.out), "saved": saved}, indent=2))
 
 
 def cmd_restore_dataverse(args):
@@ -195,8 +240,8 @@ def cmd_restore_dataverse(args):
     print(json.dumps({"doi": args.doi, "out": str(args.out), "files": restored}, indent=2))
 
 
-def build_parser():
-    parser = ArgumentParser(description=__doc__)
+def build_parser(prog="unroll fetch-rolls"):
+    parser = ArgumentParser(prog=prog, description=__doc__)
     sub = parser.add_subparsers(dest="action", required=True)
 
     lp = sub.add_parser("list-parts", help="Query ECI part list for an AC (no CAPTCHA)")
@@ -210,23 +255,23 @@ def build_parser():
     dr.add_argument("--roll", choices=sorted(eci.EROLL.keys()), default="2026-sir-draft")
     dr.add_argument("--lang", default="HIN", help="ECI language code, e.g. HIN, ENG, GUJ")
     dr.add_argument("--parts", required=True, help="Part numbers/ranges, e.g. 1-5,10")
-    dr.add_argument("--out", type=Path, required=True)
+    dr.add_argument("--out", type=Path, default=Path("./rolls"), help="Output directory (default: ./rolls)")
     dr.add_argument("--delay", type=float, default=0.5, help="Polite delay between requests (seconds)")
     dr.add_argument("--overwrite", action="store_true")
 
     ia = sub.add_parser("interactive", help="Human-in-the-loop download for CAPTCHA-gated historical rolls")
     ia.add_argument("--state", required=True, help="ECI state code, e.g. S06")
-    ia.add_argument("--ac", type=int, required=True)
-    ia.add_argument("--district", required=True, help="ECI districtCd string")
-    ia.add_argument("--publication", required=True, help="ECI publishedRollId, e.g. S06-2024-GEN-FIR")
-    ia.add_argument("--lang", default="GUJ")
-    ia.add_argument("--parts", required=True, help="Part numbers/ranges, e.g. 1-5")
-    ia.add_argument("--out", type=Path, required=True)
+    ia.add_argument("--ac", type=int, required=True, help="Assembly Constituency number")
+    ia.add_argument("--district", required=True, help="ECI districtCd string, e.g. S0602")
+    ia.add_argument("--publication", default=None, help="ECI publishedRollId (prompted if omitted, e.g. S06-2024-GEN-FIR)")
+    ia.add_argument("--lang", default=None, help="ECI language code (auto-selected from --state if omitted, e.g. GUJ)")
+    ia.add_argument("--parts", default=None, help="Part numbers/ranges (prompted if omitted, e.g. 1-5)")
+    ia.add_argument("--out", type=Path, default=Path("./rolls"), help="Output directory (default: ./rolls)")
     ia.add_argument("--delay", type=float, default=0.5)
 
     dv = sub.add_parser("restore-dataverse", help="Restore verified electoral rolls from Harvard Dataverse")
     dv.add_argument("--doi", required=True, help="Dataverse persistentId, e.g. doi:10.7910/DVN/R8MRHB")
-    dv.add_argument("--out", type=Path, required=True)
+    dv.add_argument("--out", type=Path, default=Path("./rolls"), help="Output directory (default: ./rolls)")
     dv.add_argument("--api-token", default=None, help="Optional Dataverse API token for unpublished datasets")
     dv.add_argument("--extract-tar", action="store_true", help="Extract PDFs from downloaded TAR archives")
     return parser
@@ -235,14 +280,17 @@ def build_parser():
 def main(argv=None):
     parser = build_parser()
     args = parser.parse_args(argv)
-    if args.action == "list-parts":
-        cmd_list_parts(args)
-    elif args.action == "direct":
-        cmd_direct(args)
-    elif args.action == "interactive":
-        cmd_interactive(args)
-    elif args.action == "restore-dataverse":
-        cmd_restore_dataverse(args)
+    try:
+        if args.action == "list-parts":
+            cmd_list_parts(args)
+        elif args.action == "direct":
+            cmd_direct(args)
+        elif args.action == "interactive":
+            cmd_interactive(args)
+        elif args.action == "restore-dataverse":
+            cmd_restore_dataverse(args)
+    except (OSError, ValueError, RuntimeError, requests.RequestException) as error:
+        parser.exit(1, f"unroll fetch-rolls: {error}\n")
 
 
 if __name__ == "__main__":

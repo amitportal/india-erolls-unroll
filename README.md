@@ -25,7 +25,7 @@ India's electoral rolls span **>1 million polling-station covers** and **tens of
 5. **Bounded State-Scoped Language Priors & Native BIO Entity Tagging (`9 KB–616 KB`):** Open-vocabulary state polling-station character 3-gram + token-transition packs rerank ambiguous CTC beams within strict visual-likelihood bounds while preserving standalone numbers; compact Viterbi BIO NER taggers (`hi`, `gu`) extract Person/Location/Organization spans inside unstructured addresses.
 6. **Evidence-First, Iteratively Evolvable Architecture:** Every output field records its normalized source crop `[x0, y0, x1, y1]`, raw visual text, parsed typed value, confidence score, arithmetic/identity checks, and review flag—enabling humans and AI agents to inspect review queues, mint new language profiles, retrain components, and gate releases on reproducible benchmarks.
 
-> **Honest Status Note on "Self-Evolving":** `unroll` is an **iteratively evolving, evidence-gated recognition framework**—not an unverified autonomous self-rewriting daemon in production. Every component (literal prototypes, role-conditioned CTC heads, state booth language packs, native NER models, and adversarial slot assigners) has standalone CLI training/selection tools and regression gates so humans or coding agents can safely extend and improve it across new states and Indian languages.
+> **Note on "Self-Evolving":** `unroll` is an **iteratively evolving, evidence-gated recognition framework**—not an unverified autonomous self-rewriting daemon in production. Every component (literal prototypes, role-conditioned CTC heads, state booth language packs, native NER models, and adversarial slot assigners) has standalone CLI training/selection tools and regression gates so humans or coding agents can safely extend and improve it across new states and Indian languages.
 
 ---
 
@@ -81,12 +81,39 @@ All numbers below come directly from verified, reproducible evaluation ledgers c
 
 ### Install
 
+#### Option A: One-command global CLI with `uv` (recommended, no repo clone needed)
+
+```bash
+uv tool install git+https://github.com/amitportal/india-erolls-unroll.git
+unroll --help
+```
+
+#### Option B: Local checkout with `uv`
+
 ```bash
 git clone https://github.com/amitportal/india-erolls-unroll.git
 cd india-erolls-unroll
+uv sync
+uv run unroll --help
+
+# Or activate the virtual environment directly:
+source .venv/bin/activate
+unroll --help
+```
+
+*(Note: use `uv run unroll ...`, not `uv unroll ...`. If you also want `pip` inside a `uv`-managed `.venv`, create it with `uv venv --seed`.)*
+
+#### Option C: Standard Python `venv` + `pip` (Python 3.11+)
+
+```bash
+git clone https://github.com/amitportal/india-erolls-unroll.git
+cd india-erolls-unroll
+python3 -m venv .venv
+source .venv/bin/activate
 pip install -e .
 # Optional training & dev extras:
 pip install -e ".[train,dev]"
+unroll --help
 ```
 
 ### Download Pre-Trained Models (SHA-256 Verified from HuggingFace)
@@ -160,7 +187,6 @@ unroll fetch-rolls interactive --state S06 --ac 11 --district S0602 \
 unroll download-sources --group datasets --out ./training_sources
 ```
 
-*(Note: In accordance with anti-bot and fair-access principles, this repository intentionally does **not** bundle any automated CAPTCHA solver or bypass model; historical CAPTCHA-gated endpoints prompt the human operator interactively.)*
 
 ---
 

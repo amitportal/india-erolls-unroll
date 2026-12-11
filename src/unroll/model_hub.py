@@ -157,7 +157,7 @@ def resolve_pack_file(rel_or_path, auto_download=True):
 
 
 def main(argv=None):
-    parser = ArgumentParser(description=__doc__)
+    parser = ArgumentParser(prog="unroll download-models", description=__doc__)
     parser.add_argument(
         "--group",
         choices=["all", *GROUPS.keys()],
