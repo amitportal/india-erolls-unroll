@@ -33,6 +33,3 @@ Always inspect `status`, `counts_status`, `checks.elector_total`, and `identity_
 - For booth language packs: run `train_booth_language.py` with official dated CEO station rosters and confirm standalone digits remain unchanged.
 - For cover boundary failures: inspect failing crops, run `bench_cover_boundary.py` / `train_cover_assignment.py`, and prefer distilling clean geometric fixes into `cover.py` whenever they match neural recovery at zero CPU overhead.
 
-## Guardrails & Privacy Rules
-- **NEVER commit `.env`, API tokens, raw voter PDFs, voter PII, or `paper-author-staging/`** (protected by `.gitignore`).
-- **NEVER add automated CAPTCHA-solving or anti-bot bypass code** to `download.py` or `scripts/download_eci_rolls.py`. Keep historical ECI CAPTCHA flows strictly human-in-the-loop.
